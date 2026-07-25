@@ -1,0 +1,136 @@
+#-----------------------------------------------------------
+# xsim v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sat Jul 11 13:21:22 2026
+# Process ID: 11568
+# Current directory: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog
+# Command line: xsim.exe -mode tcl -source {xsim.dir/cnn_common_stage_hls/xsim_script.tcl}
+# Log file: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/xsim.log
+# Journal file: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog\xsim.jou
+# Running On: THANH-TRUONG, OS: Windows, CPU Frequency: 2304 MHz, CPU Physical cores: 4, Host memory: 8384 MB
+#-----------------------------------------------------------
+source xsim.dir/cnn_common_stage_hls/xsim_script.tcl
+# xsim {cnn_common_stage_hls} -view {{cnn_common_stage_hls_dataflow_ana.wcfg}} -tclbatch {cnn_common_stage_hls.tcl} -protoinst {cnn_common_stage_hls.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file cnn_common_stage_hls.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity
+Time resolution is 1 ps
+open_wave_config cnn_common_stage_hls_dataflow_ana.wcfg
+source cnn_common_stage_hls.tcl
+## log_wave [get_objects -filter {type == in_port || type == out_port || type == inout_port || type == port} /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/*]
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set cinoutgroup [add_wave_group "C InOuts" -into $designtopgroup]
+## set input_r__output_r_group [add_wave_group input_r__output_r(axi_master) -into $cinoutgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $input_r__output_r_group]
+## set wdata_group [add_wave_group "Write Channel" -into $input_r__output_r_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $input_r__output_r_group]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set input_r__output_r__stage_id__return_group [add_wave_group input_r__output_r__stage_id__return(axi_slave) -into $cinoutgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/interrupt -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BRESP -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RRESP -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RDATA -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARADDR -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WSTRB -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WDATA -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWADDR -into $input_r__output_r__stage_id__return_group -radix hex
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_rst_n -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_clk -into $clockgroup
+## save_wave_config cnn_common_stage_hls.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 5 [0.00%] @ "125000"
+// RTL Simulation : 1 / 5 [0.00%] @ "260485000"

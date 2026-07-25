@@ -1,0 +1,961 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1783458904018">
+  <ports id="1" name="gmem" type="PortType" coreId="842347359" bitwidth="8" direction="DirInOut" iftype="IfTypeFifo">
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataInputObjs>call</dataInputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="2" name="input_r" type="PortType" originalName="input_r" coreId="892559160" bitwidth="64">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="3" name="output_r" type="PortType" originalName="output_r" coreId="842347359" bitwidth="64">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="4" name="stage_id" type="PortType" originalName="stage_id" coreId="842412597" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <edges id="99" source_obj="//@ports.3" sink_obj="//@blocks.0/@node_objs.0"/>
+  <edges id="102" source_obj="//@ports.2" sink_obj="//@blocks.0/@node_objs.1"/>
+  <edges id="104" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.2"/>
+  <edges id="105" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="106" edge_type="CtrlEdge" source_obj="//@blocks.6" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="109" edge_type="CtrlEdge" source_obj="//@blocks.5" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="112" edge_type="CtrlEdge" source_obj="//@blocks.4" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="115" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="118" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="121" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="124" source_obj="//@ports.0" sink_obj="//@blocks.5/@node_objs.0"/>
+  <edges id="125" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.5/@node_objs.0"/>
+  <edges id="128" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="131" source_obj="//@ports.0" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="132" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="133" edge_type="CtrlEdge" source_obj="//@blocks.10" sink_obj="//@blocks.5/@node_objs.3"/>
+  <edges id="136" source_obj="//@ports.0" sink_obj="//@blocks.4/@node_objs.0"/>
+  <edges id="137" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.4/@node_objs.0"/>
+  <edges id="140" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="141" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="144" source_obj="//@ports.0" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="145" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="146" edge_type="CtrlEdge" source_obj="//@blocks.9" sink_obj="//@blocks.4/@node_objs.3"/>
+  <edges id="149" source_obj="//@ports.0" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="150" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="153" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="154" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="157" source_obj="//@ports.0" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="158" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="159" edge_type="CtrlEdge" source_obj="//@blocks.8" sink_obj="//@blocks.3/@node_objs.3"/>
+  <edges id="162" source_obj="//@ports.0" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="163" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="166" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="169" source_obj="//@ports.0" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="170" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="171" edge_type="CtrlEdge" source_obj="//@blocks.7" sink_obj="//@blocks.2/@node_objs.3"/>
+  <edges id="174" source_obj="//@ports.0" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="175" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="177" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="179" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="180" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="182" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="183" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="185" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="188" source_obj="//@ports.0" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="189" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="190" edge_type="CtrlEdge" source_obj="//@blocks.6" sink_obj="//@blocks.1/@node_objs.6"/>
+  <edges id="191" edge_type="CtrlEdge" source_obj="//@blocks.7" sink_obj="//@blocks.6/@node_objs.0"/>
+  <edges id="192" edge_type="CtrlEdge" source_obj="//@blocks.8" sink_obj="//@blocks.7/@node_objs.0"/>
+  <edges id="193" edge_type="CtrlEdge" source_obj="//@blocks.9" sink_obj="//@blocks.8/@node_objs.0"/>
+  <edges id="194" edge_type="CtrlEdge" source_obj="//@blocks.10" sink_obj="//@blocks.9/@node_objs.0"/>
+  <edges id="195" sink_obj="//@blocks.5/@node_objs.0"/>
+  <edges id="196" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="197" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="198" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="199" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="200" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="201" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="202" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="203" sink_obj="//@blocks.4/@node_objs.0"/>
+  <edges id="204" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="205" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="206" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="207" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="208" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="209" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="210" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="211" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="212" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="213" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="214" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="215" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="216" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="217" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="218" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="219" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="220" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="221" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="222" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="223" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="224" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="225" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="226" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="227" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="228" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="229" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="230" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="231" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="232" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="233" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="234" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="235" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="236" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="237" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="238" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="239" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="240" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="241" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="242" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="243" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="244" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="245" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="246" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="247" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="248" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="249" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="250" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="251" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="252" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="253" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="254" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="255" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="256" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="257" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="258" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="259" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="260" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="261" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="262" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="263" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="264" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="265" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="266" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="267" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="268" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="269" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="270" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="271" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="272" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="273" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="274" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="275" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="276" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="277" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="278" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="279" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="280" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="281" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="282" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="283" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="284" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="461" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.6"/>
+  <edges id="462" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.5"/>
+  <edges id="463" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.4"/>
+  <edges id="464" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.3"/>
+  <edges id="465" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.2"/>
+  <edges id="466" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.1"/>
+  <edges id="467" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.6"/>
+  <edges id="468" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.7"/>
+  <edges id="469" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.8"/>
+  <edges id="470" edge_type="CtrlEdge" source_obj="//@blocks.4" sink_obj="//@blocks.9"/>
+  <edges id="471" edge_type="CtrlEdge" source_obj="//@blocks.5" sink_obj="//@blocks.10"/>
+  <edges id="472" edge_type="CtrlEdge" source_obj="//@blocks.6" sink_obj="//@blocks.7"/>
+  <edges id="473" edge_type="CtrlEdge" source_obj="//@blocks.7" sink_obj="//@blocks.8"/>
+  <edges id="474" edge_type="CtrlEdge" source_obj="//@blocks.8" sink_obj="//@blocks.9"/>
+  <edges id="475" edge_type="CtrlEdge" source_obj="//@blocks.9" sink_obj="//@blocks.10"/>
+  <edges id="476" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="477" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="478" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="479" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="480" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="481" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="482" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="483" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.1" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="484" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="485" edge_type="VirtEdge" source_obj="//@blocks.4/@node_objs.1" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="486" edge_type="VirtEdge" source_obj="//@blocks.4/@node_objs.0" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="487" edge_type="VirtEdge" source_obj="//@blocks.5/@node_objs.1" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="488" edge_type="VirtEdge" source_obj="//@blocks.5/@node_objs.0" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="489" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="490" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="491" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="492" edge_type="VirtEdge" source_obj="//@blocks.4/@node_objs.0" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="493" edge_type="VirtEdge" source_obj="//@blocks.5/@node_objs.0" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="494" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="495" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="496" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="497" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="498" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="499" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="500" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="501" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="502" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.1" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="503" edge_type="VirtEdge" source_obj="//@blocks.4/@node_objs.0" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="504" edge_type="VirtEdge" source_obj="//@blocks.4/@node_objs.1" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="505" edge_type="VirtEdge" source_obj="//@blocks.5/@node_objs.0" sink_obj="//@blocks.5/@node_objs.1"/>
+  <edges id="506" edge_type="VirtEdge" source_obj="//@blocks.5/@node_objs.1" sink_obj="//@blocks.5/@node_objs.2"/>
+  <edges id="-124" source_obj="//@blocks.5/@node_objs.0" sink_obj="//@ports.0"/>
+  <edges id="-131" source_obj="//@blocks.5/@node_objs.2" sink_obj="//@ports.0"/>
+  <edges id="-136" source_obj="//@blocks.4/@node_objs.0" sink_obj="//@ports.0"/>
+  <edges id="-144" source_obj="//@blocks.4/@node_objs.2" sink_obj="//@ports.0"/>
+  <edges id="-149" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@ports.0"/>
+  <edges id="-157" source_obj="//@blocks.3/@node_objs.2" sink_obj="//@ports.0"/>
+  <edges id="-162" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@ports.0"/>
+  <edges id="-169" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@ports.0"/>
+  <edges id="-174" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@ports.0"/>
+  <edges id="-188" source_obj="//@blocks.1/@node_objs.5" sink_obj="//@ports.0"/>
+  <blocks id="58" name="entry" type="BlockType">
+    <controlOutputObjs>if.end</controlOutputObjs>
+    <controlOutputObjs>for.inc.i.preheader</controlOutputObjs>
+    <controlOutputObjs>for.inc.i11.preheader</controlOutputObjs>
+    <controlOutputObjs>for.inc.i27.preheader</controlOutputObjs>
+    <controlOutputObjs>for.inc.i43.preheader</controlOutputObjs>
+    <controlOutputObjs>for.inc.i59.preheader</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="54" name="stage_id_read" lineNumber="45" originalName="stage_id" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." coreName="s_axilite" implIndex="s_axilite" control="no" opType="adapter" coreId="114" contextFuncName="cnn_common_stage_hls" bitwidth="32" opcode="read" m_display="0" m_delay="1.0" m_topoIndex="1" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>stage_id</dataInputObjs>
+      <dataOutputObjs>switch</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="55" name="output_r_read" lineNumber="45" originalName="output_r" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." coreName="s_axilite" implIndex="s_axilite" control="no" opType="adapter" coreId="114" contextFuncName="cnn_common_stage_hls" bitwidth="64" opcode="read" m_display="0" m_delay="1.0" m_topoIndex="2" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>output_r</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="56" name="input_r_read" lineNumber="45" originalName="input_r" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." coreName="s_axilite" implIndex="s_axilite" control="no" opType="adapter" coreId="114" contextFuncName="cnn_common_stage_hls" bitwidth="64" opcode="read" m_display="0" m_delay="1.0" m_topoIndex="3" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>input_r</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="57" name="_ln66" lineNumber="66" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="switch" m_display="0" m_delay="0.93" m_topoIndex="4" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="66" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>read</dataInputObjs>
+      <controlInputObjs>if.end</controlInputObjs>
+      <controlInputObjs>for.inc.i.preheader</controlInputObjs>
+      <controlInputObjs>for.inc.i11.preheader</controlInputObjs>
+      <controlInputObjs>for.inc.i27.preheader</controlInputObjs>
+      <controlInputObjs>for.inc.i43.preheader</controlInputObjs>
+      <controlInputObjs>for.inc.i59.preheader</controlInputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>66</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="66" name="for.inc.i59.preheader" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>if.end</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="59" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="5" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="60" name="_ln193" lineNumber="193" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_stem_forward_fu_189" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="3.0" nodeLatency="1" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="193" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>stem_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="61" name="_ln208" lineNumber="208" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_resblock_forward_fu_208" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="5.0" nodeLatency="1" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="208" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>resblock_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="62" name="_ln245" lineNumber="245" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_downsample_forward_fu_246" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="7.0" nodeLatency="1" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="245" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>downsample_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="63" name="_ln260" lineNumber="260" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_resblock2_forward_fu_266" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="9.0" nodeLatency="1" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="260" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>resblock2_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="64" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="11.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="10" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="65" name="br_ln0" coreId="1852793632" opcode="br" nodeLabel="12.0" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>193</validLinenumbers>
+      <validLinenumbers>208</validLinenumbers>
+      <validLinenumbers>245</validLinenumbers>
+      <validLinenumbers>260</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="71" name="for.inc.i43.preheader" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>if.end12</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="67" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="13.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="17" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="68" name="_ln151" lineNumber="151" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_resblock2_forward_fu_266" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="15.0" nodeLatency="1" m_display="0" m_topoIndex="21" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="151" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>resblock2_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="69" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348" coreId="1852793632" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="17.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="25" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="70" name="br_ln0" coreId="757935405" opcode="br" nodeLabel="18.0" m_display="0" m_topoIndex="29" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end12</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>151</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="76" name="for.inc.i27.preheader" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>if.end13</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="72" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321" coreId="1431261768" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="13.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="18" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="_ln131" lineNumber="131" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_downsample_forward_fu_246" coreId="1730569587" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="15.0" nodeLatency="1" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="131" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>downsample_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357" coreId="1918986355" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="17.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="26" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="br_ln0" coreId="741946929" opcode="br" nodeLabel="18.0" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end13</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>131</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="81" name="for.inc.i11.preheader" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>if.end14</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="77" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330" coreId="1702060386" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="13.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="19" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="_ln89" lineNumber="89" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_resblock_forward_fu_208" coreId="741487932" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="15.0" nodeLatency="1" m_display="0" m_topoIndex="23" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="89" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>resblock_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366" coreId="1701273971" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="17.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="27" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="br_ln0" coreId="1819310149" opcode="br" nodeLabel="18.0" m_display="0" m_topoIndex="31" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end14</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>89</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="86" name="for.inc.i.preheader" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>if.end15</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339" coreId="1629954158" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="13.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="20" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_READ_AXI_LOOP</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="_ln69" lineNumber="69" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_stem_forward_fu_189" coreId="1684370017" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="15.0" nodeLatency="1" m_display="0" m_topoIndex="24" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="69" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <constName>stem_forward</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="_ln45" lineNumber="45" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." rtlName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375" coreId="1752379235" contextFuncName="cnn_common_stage_hls" opcode="call" nodeLabel="17.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="28" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="45" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+      <dataInputObjs>gmem</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>gmem</dataOutputObjs>
+      <constName>cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="85" name="br_ln0" coreId="1631286127" opcode="br" nodeLabel="18.0" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end15</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>45</validLinenumbers>
+      <validLinenumbers>69</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="88" name="if.end" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlInputObjs>for.inc.i59.preheader</controlInputObjs>
+    <controlOutputObjs>switch</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>if.end12</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="87" name="br_ln0" coreId="1818322464" opcode="br" nodeLabel="12.0" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end12</controlInputObjs>
+    </node_objs>
+  </blocks>
+  <blocks id="90" name="if.end12" type="BlockType">
+    <controlInputObjs>for.inc.i43.preheader</controlInputObjs>
+    <controlInputObjs>if.end</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>if.end13</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="br_ln0" coreId="840979276" opcode="br" nodeLabel="12.0" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end13</controlInputObjs>
+    </node_objs>
+  </blocks>
+  <blocks id="92" name="if.end13" type="BlockType">
+    <controlInputObjs>for.inc.i27.preheader</controlInputObjs>
+    <controlInputObjs>if.end12</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>if.end14</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="br_ln0" coreId="842149938" opcode="br" nodeLabel="12.0" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end14</controlInputObjs>
+    </node_objs>
+  </blocks>
+  <blocks id="94" name="if.end14" type="BlockType">
+    <controlInputObjs>for.inc.i11.preheader</controlInputObjs>
+    <controlInputObjs>if.end13</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>if.end15</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="93" name="br_ln0" coreId="1797268061" opcode="br" nodeLabel="12.0" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end15</controlInputObjs>
+    </node_objs>
+  </blocks>
+  <blocks id="96" name="if.end15" type="BlockType">
+    <controlInputObjs>for.inc.i.preheader</controlInputObjs>
+    <controlInputObjs>if.end14</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="95" name="_ln299" lineNumber="299" fileName="../src/cnn_common_stage_hls.cpp" fileDirectory=".." coreId="741946929" contextFuncName="cnn_common_stage_hls" opcode="ret" nodeLabel="12.0" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../src/cnn_common_stage_hls.cpp" linenumber="299" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="cnn_common_stage_hls"/>
+    </node_objs>
+    <fileValidLineNumbers fileName="../src/cnn_common_stage_hls.cpp">
+      <validLinenumbers>299</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <ScheduleInfo time="0"/>
+  <ScheduleInfo time="1"/>
+  <ScheduleInfo time="2"/>
+  <ScheduleInfo time="3"/>
+  <ScheduleInfo time="4"/>
+  <ScheduleInfo time="5"/>
+  <ScheduleInfo time="6"/>
+  <ScheduleInfo time="7"/>
+  <ScheduleInfo time="8"/>
+  <ScheduleInfo time="9"/>
+  <ScheduleInfo time="10"/>
+  <ScheduleInfo time="11"/>
+  <ScheduleInfo time="12"/>
+  <ScheduleInfo time="13"/>
+  <ScheduleInfo time="14"/>
+  <ScheduleInfo time="15"/>
+  <ScheduleInfo time="16"/>
+  <ScheduleInfo time="17"/>
+  <ScheduleInfo time="18"/>
+  <regnodes realName="stage_id_read_reg_384">
+    <nodeIds>54</nodeIds>
+  </regnodes>
+  <regnodes realName="output_r_read_reg_388">
+    <nodeIds>55</nodeIds>
+  </regnodes>
+  <regnodes realName="input_r_read_reg_397">
+    <nodeIds>56</nodeIds>
+  </regnodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375">
+    <nodeIds>84</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180">
+    <nodeIds>59</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357">
+    <nodeIds>74</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348">
+    <nodeIds>69</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366">
+    <nodeIds>79</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_downsample_forward_fu_246">
+    <nodeIds>62</nodeIds>
+    <nodeIds>73</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_resblock_forward_fu_208">
+    <nodeIds>61</nodeIds>
+    <nodeIds>78</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330">
+    <nodeIds>77</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_resblock2_forward_fu_266">
+    <nodeIds>63</nodeIds>
+    <nodeIds>68</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339">
+    <nodeIds>82</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_stem_forward_fu_189">
+    <nodeIds>60</nodeIds>
+    <nodeIds>83</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321">
+    <nodeIds>72</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303">
+    <nodeIds>64</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312">
+    <nodeIds>67</nodeIds>
+  </moduleNodes>
+  <ioNodes realName="input_r_read_read_fu_174">
+    <nodeIds>56</nodeIds>
+  </ioNodes>
+  <ioNodes realName="stage_id_read_read_fu_162">
+    <nodeIds>54</nodeIds>
+  </ioNodes>
+  <ioNodes realName="output_r_read_read_fu_168">
+    <nodeIds>55</nodeIds>
+  </ioNodes>
+  <memoryPorts dataString="conv_out" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="conv_out_1" portID="100">
+    <nodeIds>73</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="down_b" portID="100">
+    <nodeIds>73</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="down_m" portID="100">
+    <nodeIds>73</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="down_s" portID="100">
+    <nodeIds>73</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="down_w" portID="100">
+    <nodeIds>73</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="in_buf" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>73</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>82</nodeIds>
+    <nodeIds>83</nodeIds>
+    <nodeIds>77</nodeIds>
+    <nodeIds>72</nodeIds>
+    <nodeIds>67</nodeIds>
+    <nodeIds>59</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="mask_table" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>61</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="one_half_table" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>61</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="out_buf" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>78</nodeIds>
+    <nodeIds>73</nodeIds>
+    <nodeIds>84</nodeIds>
+    <nodeIds>79</nodeIds>
+    <nodeIds>74</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>69</nodeIds>
+    <nodeIds>63</nodeIds>
+    <nodeIds>64</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_b1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_b2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_m1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_m2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_s1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_s2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_w1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_w2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_zw1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res1_zw2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>61</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_b1" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_b2" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_m1" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_m2" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_s1" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_s2" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_w1" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_w2" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_zw1" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="res2_zw2" portID="100">
+    <nodeIds>68</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="scratch1" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>61</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="scratch2" portID="100">
+    <nodeIds>78</nodeIds>
+    <nodeIds>68</nodeIds>
+    <nodeIds>61</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="stem_b" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="stem_m" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="stem_s" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="stem_w" portID="100">
+    <nodeIds>83</nodeIds>
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="tmp1" portID="100">
+    <nodeIds>60</nodeIds>
+    <nodeIds>61</nodeIds>
+    <nodeIds>62</nodeIds>
+    <nodeIds>63</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="tmp2" portID="100">
+    <nodeIds>61</nodeIds>
+    <nodeIds>62</nodeIds>
+  </memoryPorts>
+  <ioPorts name="gmem">
+    <contents name="call">
+      <nodeIds>82</nodeIds>
+      <nodeIds>84</nodeIds>
+      <nodeIds>77</nodeIds>
+      <nodeIds>79</nodeIds>
+      <nodeIds>72</nodeIds>
+      <nodeIds>74</nodeIds>
+      <nodeIds>67</nodeIds>
+      <nodeIds>69</nodeIds>
+      <nodeIds>59</nodeIds>
+      <nodeIds>64</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="input_r">
+    <contents name="read">
+      <nodeIds>56</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="output_r">
+    <contents name="read">
+      <nodeIds>55</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="stage_id">
+    <contents name="read">
+      <nodeIds>54</nodeIds>
+    </contents>
+  </ioPorts>
+  <fsm>
+    <states id="1">
+      <operations id="43" stage="1" latency="1"/>
+      <operations id="44" stage="1" latency="1"/>
+      <operations id="45" stage="1" latency="1"/>
+      <operations id="46" stage="1" latency="1"/>
+      <operations id="47" stage="1" latency="1"/>
+      <operations id="48" stage="1" latency="1"/>
+      <operations id="49" stage="1" latency="1"/>
+      <operations id="50" stage="1" latency="1"/>
+      <operations id="51" stage="1" latency="1"/>
+      <operations id="52" stage="1" latency="1"/>
+      <operations id="53" stage="1" latency="1"/>
+      <operations id="54" stage="1" latency="1"/>
+      <operations id="55" stage="1" latency="1"/>
+      <operations id="56" stage="1" latency="1"/>
+      <operations id="57" stage="1" latency="1"/>
+    </states>
+    <states id="2">
+      <operations id="59" stage="2" latency="2"/>
+    </states>
+    <states id="3">
+      <operations id="59" stage="1" latency="2"/>
+    </states>
+    <states id="4">
+      <operations id="60" stage="2" latency="2"/>
+    </states>
+    <states id="5">
+      <operations id="60" stage="1" latency="2"/>
+    </states>
+    <states id="6">
+      <operations id="61" stage="2" latency="2"/>
+    </states>
+    <states id="7">
+      <operations id="61" stage="1" latency="2"/>
+    </states>
+    <states id="8">
+      <operations id="62" stage="2" latency="2"/>
+    </states>
+    <states id="9">
+      <operations id="62" stage="1" latency="2"/>
+    </states>
+    <states id="10">
+      <operations id="63" stage="2" latency="2"/>
+    </states>
+    <states id="11">
+      <operations id="63" stage="1" latency="2"/>
+    </states>
+    <states id="12">
+      <operations id="64" stage="2" latency="2"/>
+    </states>
+    <states id="13">
+      <operations id="64" stage="1" latency="2"/>
+      <operations id="65" stage="1" latency="1"/>
+      <operations id="87" stage="1" latency="1"/>
+      <operations id="89" stage="1" latency="1"/>
+      <operations id="91" stage="1" latency="1"/>
+      <operations id="93" stage="1" latency="1"/>
+      <operations id="95" stage="1" latency="1"/>
+    </states>
+    <states id="14">
+      <operations id="67" stage="2" latency="2"/>
+      <operations id="72" stage="2" latency="2"/>
+      <operations id="77" stage="2" latency="2"/>
+      <operations id="82" stage="2" latency="2"/>
+    </states>
+    <states id="15">
+      <operations id="67" stage="1" latency="2"/>
+      <operations id="72" stage="1" latency="2"/>
+      <operations id="77" stage="1" latency="2"/>
+      <operations id="82" stage="1" latency="2"/>
+    </states>
+    <states id="16">
+      <operations id="68" stage="2" latency="2"/>
+      <operations id="73" stage="2" latency="2"/>
+      <operations id="78" stage="2" latency="2"/>
+      <operations id="83" stage="2" latency="2"/>
+    </states>
+    <states id="17">
+      <operations id="68" stage="1" latency="2"/>
+      <operations id="73" stage="1" latency="2"/>
+      <operations id="78" stage="1" latency="2"/>
+      <operations id="83" stage="1" latency="2"/>
+    </states>
+    <states id="18">
+      <operations id="69" stage="2" latency="2"/>
+      <operations id="74" stage="2" latency="2"/>
+      <operations id="79" stage="2" latency="2"/>
+      <operations id="84" stage="2" latency="2"/>
+    </states>
+    <states id="19">
+      <operations id="69" stage="1" latency="2"/>
+      <operations id="70" stage="1" latency="1"/>
+      <operations id="74" stage="1" latency="2"/>
+      <operations id="75" stage="1" latency="1"/>
+      <operations id="79" stage="1" latency="2"/>
+      <operations id="80" stage="1" latency="1"/>
+      <operations id="84" stage="1" latency="2"/>
+      <operations id="85" stage="1" latency="1"/>
+    </states>
+    <transitions inState="1" outState="2">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="1" outState="13">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="1" outState="14">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="2" outState="3">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="3" outState="4">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="4" outState="5">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="5" outState="6">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="6" outState="7">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="7" outState="8">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="8" outState="9">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="9" outState="10">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="10" outState="11">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="11" outState="12">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="12" outState="13">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="14" outState="15">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="15" outState="16">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="16" outState="17">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="17" outState="18">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="18" outState="19">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="19" outState="13">
+      <condition id="-1"/>
+    </transitions>
+  </fsm>
+  <CFGRegionsRoot>
+    <cfgRegions mId="1" mTag="cnn_common_stage_hls" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1" mMinLatency="1" mMaxLatency="3906983">
+      <basicBlocks>58</basicBlocks>
+      <basicBlocks>66</basicBlocks>
+      <basicBlocks>71</basicBlocks>
+      <basicBlocks>76</basicBlocks>
+      <basicBlocks>81</basicBlocks>
+      <basicBlocks>86</basicBlocks>
+      <basicBlocks>88</basicBlocks>
+      <basicBlocks>90</basicBlocks>
+      <basicBlocks>92</basicBlocks>
+      <basicBlocks>94</basicBlocks>
+      <basicBlocks>96</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+  </CFGRegionsRoot>
+</cdfg:DBCdfg>

@@ -1,0 +1,128 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../../tb/tb_cnn_common_stage_hls.cpp in debug mode
+   Compiling(apcc) ../../../../../layers/stem.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:11:31 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 7.089 seconds; peak allocated memory: 1.105 MB.
+   Compiling(apcc) ../../../../../layers/resblock2.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:11:40 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 0 seconds. Total elapsed time: 5.558 seconds; peak allocated memory: 0.918 MB.
+   Compiling(apcc) ../../../../../layers/resblock.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:11:49 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.398 seconds; peak allocated memory: 1.238 MB.
+   Compiling(apcc) ../../../../../common/relu_ref.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:11:59 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.147 seconds; peak allocated memory: 0.715 MB.
+   Compiling(apcc) ../../../../../common/quant.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:12:07 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.944 seconds; peak allocated memory: 0.945 MB.
+   Compiling(apcc) ../../../../../layers/downsample.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:12:17 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.208 seconds; peak allocated memory: 1.230 MB.
+   Compiling(apcc) ../../../../../common/conv1d_ref.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:12:27 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.389 seconds; peak allocated memory: 1.113 MB.
+   Compiling ../../../../../src/cnn_common_stage_hls.cpp in debug mode
+   Compiling(apcc) ../../../../../common/add_ref.c in debug mode
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:12:37 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.385 seconds; peak allocated memory: 1.105 MB.
+   Generating csim.exe
+=== HLS Stage-configurable CNN IP Testbench ===
+sample_index = 0
+Loaded path: ../../../../../tb_data/test_inputs_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_stem_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_res1_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_down1_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_res2_uint8.txt
+Loaded path: ../../../../../tb_data/python_cnn_output_after_res2_uint8.txt
+
+--- Run stage 0: STEM ---
+
+[HLS STEM vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 1: RES1 ---
+
+[HLS RES1 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 2: DOWN1 ---
+
+[HLS DOWN1 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 3: RES2 ---
+
+[HLS RES2 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 4: FULL regression mode ---
+
+[HLS stage sequence RES2 vs HLS FULL RES2]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+[HLS stage sequence RES2 vs Python boundary RES2]
+size       = 5120
+max_diff   = 4
+mean_abs   = 0.145508
+mismatches = 526 / 5120
+max_idx    = 1558, a=74, b=78
+status     = PASS
+
+=== SUMMARY ===
+failed_checks = 0
+HLS_STAGE_TEST_STATUS PASS
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

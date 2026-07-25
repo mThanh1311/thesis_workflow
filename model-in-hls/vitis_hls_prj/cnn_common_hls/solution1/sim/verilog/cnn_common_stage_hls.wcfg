@@ -1,0 +1,1730 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="cnn_common_stage_hls.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_dataflow_monitor_sv " />
+            <top_module name="apatb_cnn_common_stage_hls_top" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0ns"></ZoomStartTime>
+      <ZoomEndTime time="2000ns"></ZoomEndTime>
+      <Cursor1Time time="0ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="257"></NameColumnWidth>
+      <ValueColumnWidth column_width="84"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="4" />
+   <wvobject fp_name="HLS Process Summary Group" type="group">
+      <obj_property name="label">HLS Process Summary</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity" type="group">
+         <obj_property name="label">AESL_inst_cnn_common_stage_hls_activity</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="UseFullPath">true</obj_property>
+         <obj_property name="ElementShortName">AESL_inst_cnn_common_stage_hls_activity</obj_property>
+         <obj_property name="ObjectShortName">AESL_inst_cnn_common_stage_hls_activity</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+         <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+         <obj_property name="CustomSignalColor">turquoise</obj_property>
+         <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+         <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity.dataflowTxWaveData.Cycles</obj_property>
+         <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity.dataflowTxWaveData.OutStanding</obj_property>
+         <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity.dataflowTxTooltipData</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity" type="group">
+            <obj_property name="label">grp_stem_forward_fu_189_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_stem_forward_fu_189_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_stem_forward_fu_189_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity.dataflowTxTooltipData</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity" type="group">
+               <obj_property name="label">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity" type="group">
+               <obj_property name="label">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity" type="group">
+            <obj_property name="label">grp_resblock_forward_fu_208_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_resblock_forward_fu_208_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock_forward_fu_208_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity.dataflowTxTooltipData</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity" type="group">
+               <obj_property name="label">grp_conv1d_ref_fu_62_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_conv1d_ref_fu_62_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_conv1d_ref_fu_62_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity.dataflowTxTooltipData</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity" type="group">
+                  <obj_property name="label">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity.dataflowTxTooltipData</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity" type="group">
+               <obj_property name="label">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity" type="group">
+               <obj_property name="label">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity" type="group">
+               <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity" type="group">
+               <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity" type="group">
+               <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity" type="group">
+            <obj_property name="label">grp_downsample_forward_fu_246_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_downsample_forward_fu_246_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_downsample_forward_fu_246_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity.dataflowTxTooltipData</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity" type="group">
+               <obj_property name="label">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity" type="group">
+               <obj_property name="label">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity" type="group">
+            <obj_property name="label">grp_resblock2_forward_fu_266_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_resblock2_forward_fu_266_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock2_forward_fu_266_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity.dataflowTxTooltipData</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity" type="group">
+               <obj_property name="label">grp_conv1d_ref_1_fu_62_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_conv1d_ref_1_fu_62_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_conv1d_ref_1_fu_62_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity.dataflowTxTooltipData</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity" type="group">
+                  <obj_property name="label">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <obj_property name="UseFullPath">true</obj_property>
+                  <obj_property name="ElementShortName">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity</obj_property>
+                  <obj_property name="ObjectShortName">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity</obj_property>
+                  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+                  <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+                  <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+                  <obj_property name="CustomSignalColor">turquoise</obj_property>
+                  <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+                  <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity.dataflowTxWaveData.Cycles</obj_property>
+                  <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity.dataflowTxWaveData.OutStanding</obj_property>
+                  <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity.dataflowTxTooltipData</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity" type="group">
+               <obj_property name="label">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity" type="group">
+               <obj_property name="label">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity" type="group">
+               <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity" type="group">
+               <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity" type="group">
+               <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <obj_property name="UseFullPath">true</obj_property>
+               <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity</obj_property>
+               <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+               <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+               <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+               <obj_property name="CustomSignalColor">turquoise</obj_property>
+               <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+               <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity.dataflowTxWaveData.Cycles</obj_property>
+               <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity.dataflowTxWaveData.OutStanding</obj_property>
+               <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity.dataflowTxTooltipData</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity" type="group">
+            <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="UseFullPath">true</obj_property>
+            <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+            <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+            <obj_property name="EnumTransactionColorTable">0=blank ffff=blank 0bad=#FF0000</obj_property>
+            <obj_property name="UseCustomSignalColor">true</obj_property>
+            <obj_property name="CustomSignalColor">turquoise</obj_property>
+            <obj_property name="EnumTransactionValueTable">65535=blank</obj_property>
+            <obj_property name="Render_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity.dataflowTxWaveData.Cycles</obj_property>
+            <obj_property name="Value_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity.dataflowTxWaveData.OutStanding</obj_property>
+            <obj_property name="Detail_Data">/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity.dataflowTxTooltipData</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/AESL_inst_cnn_common_stage_hls_activity" type="protoinst">
+      <obj_property name="ElementShortName">AESL_inst_cnn_common_stage_hls_activity</obj_property>
+      <obj_property name="ObjectShortName">AESL_inst_cnn_common_stage_hls_activity</obj_property>
+   </wvobject>
+   <wvobject fp_name="AESL_inst_cnn_common_stage_hls_group" type="group">
+      <obj_property name="label">AESL_inst_cnn_common_stage_hls</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_stem_forward_fu_189_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_stem_forward_fu_189_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_resblock_forward_fu_208_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_resblock_forward_fu_208_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_downsample_forward_fu_246_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_downsample_forward_fu_246_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_resblock2_forward_fu_266_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_resblock2_forward_fu_266_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity" type="protoinst">
+         <obj_property name="ElementShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity</obj_property>
+         <obj_property name="ObjectShortName">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity</obj_property>
+      </wvobject>
+      <wvobject fp_name="AESL_inst_cnn_common_stage_hls_Handshake_group" type="group">
+         <obj_property name="label">Block-level handshake</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_start" type="logic">
+            <obj_property name="ElementShortName">ap_start</obj_property>
+            <obj_property name="ObjectShortName">ap_start</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_ready" type="logic">
+            <obj_property name="ElementShortName">ap_ready</obj_property>
+            <obj_property name="ObjectShortName">ap_ready</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_done" type="logic">
+            <obj_property name="ElementShortName">ap_done</obj_property>
+            <obj_property name="ObjectShortName">ap_done</obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_stem_forward_fu_189_group" type="group">
+         <obj_property name="label">grp_stem_forward_fu_189</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="grp_stem_forward_fu_189_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_group" type="group">
+            <obj_property name="label">grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_group" type="group">
+            <obj_property name="label">grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_resblock_forward_fu_208_group" type="group">
+         <obj_property name="label">grp_resblock_forward_fu_208</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_conv1d_ref_fu_62_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_conv1d_ref_fu_62_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="grp_resblock_forward_fu_208_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_conv1d_ref_fu_62_group" type="group">
+            <obj_property name="label">grp_conv1d_ref_fu_62</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity" type="protoinst">
+               <obj_property name="ElementShortName">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity</obj_property>
+            </wvobject>
+            <wvobject fp_name="grp_conv1d_ref_fu_62_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_group" type="group">
+               <obj_property name="label">grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_Handshake_group" type="group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/ap_start" type="logic">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/ap_ready" type="logic">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/ap_done" type="logic">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_quantize_multiplier_fu_93_group" type="group">
+            <obj_property name="label">grp_quantize_multiplier_fu_93</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_quantize_multiplier_fu_93_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_quantize_multiplier_fu_103_group" type="group">
+            <obj_property name="label">grp_quantize_multiplier_fu_103</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_quantize_multiplier_fu_103_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_group" type="group">
+            <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_group" type="group">
+            <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_group" type="group">
+            <obj_property name="label">grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_downsample_forward_fu_246_group" type="group">
+         <obj_property name="label">grp_downsample_forward_fu_246</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="grp_downsample_forward_fu_246_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_group" type="group">
+            <obj_property name="label">grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_group" type="group">
+            <obj_property name="label">grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_resblock2_forward_fu_266_group" type="group">
+         <obj_property name="label">grp_resblock2_forward_fu_266</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_conv1d_ref_1_fu_62_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_conv1d_ref_1_fu_62_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_93_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_quantize_multiplier_fu_103_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity" type="protoinst">
+            <obj_property name="ElementShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity</obj_property>
+            <obj_property name="ObjectShortName">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity</obj_property>
+         </wvobject>
+         <wvobject fp_name="grp_resblock2_forward_fu_266_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_conv1d_ref_1_fu_62_group" type="group">
+            <obj_property name="label">grp_conv1d_ref_1_fu_62</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity" type="protoinst">
+               <obj_property name="ElementShortName">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity</obj_property>
+               <obj_property name="ObjectShortName">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity</obj_property>
+            </wvobject>
+            <wvobject fp_name="grp_conv1d_ref_1_fu_62_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_group" type="group">
+               <obj_property name="label">grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_Handshake_group" type="group">
+                  <obj_property name="label">Block-level handshake</obj_property>
+                  <obj_property name="DisplayName">label</obj_property>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/ap_start" type="logic">
+                     <obj_property name="ElementShortName">ap_start</obj_property>
+                     <obj_property name="ObjectShortName">ap_start</obj_property>
+                  </wvobject>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/ap_ready" type="logic">
+                     <obj_property name="ElementShortName">ap_ready</obj_property>
+                     <obj_property name="ObjectShortName">ap_ready</obj_property>
+                  </wvobject>
+                  <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/ap_done" type="logic">
+                     <obj_property name="ElementShortName">ap_done</obj_property>
+                     <obj_property name="ObjectShortName">ap_done</obj_property>
+                  </wvobject>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_quantize_multiplier_fu_93_group" type="group">
+            <obj_property name="label">grp_quantize_multiplier_fu_93</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_quantize_multiplier_fu_93_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_quantize_multiplier_fu_103_group" type="group">
+            <obj_property name="label">grp_quantize_multiplier_fu_103</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_quantize_multiplier_fu_103_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_group" type="group">
+            <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_group" type="group">
+            <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_group" type="group">
+            <obj_property name="label">grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_Handshake_group" type="group">
+               <obj_property name="label">Block-level handshake</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/ap_start" type="logic">
+                  <obj_property name="ElementShortName">ap_start</obj_property>
+                  <obj_property name="ObjectShortName">ap_start</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/ap_ready" type="logic">
+                  <obj_property name="ElementShortName">ap_ready</obj_property>
+                  <obj_property name="ObjectShortName">ap_ready</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/ap_done" type="logic">
+                  <obj_property name="ElementShortName">ap_done</obj_property>
+                  <obj_property name="ObjectShortName">ap_done</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_group" type="group">
+         <obj_property name="label">grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_Handshake_group" type="group">
+            <obj_property name="label">Block-level handshake</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/ap_start" type="logic">
+               <obj_property name="ElementShortName">ap_start</obj_property>
+               <obj_property name="ObjectShortName">ap_start</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/ap_ready" type="logic">
+               <obj_property name="ElementShortName">ap_ready</obj_property>
+               <obj_property name="ObjectShortName">ap_ready</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/ap_done" type="logic">
+               <obj_property name="ElementShortName">ap_done</obj_property>
+               <obj_property name="ObjectShortName">ap_done</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group497" type="group">
+      <obj_property name="label">Design Top Signals</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="group498" type="group">
+         <obj_property name="label">C InOuts</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="group499" type="group">
+            <obj_property name="label">input_r__output_r(axi_master)</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="group500" type="group">
+               <obj_property name="label">Read Channel</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RRESP" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_RRESP[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RRESP[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RUSER" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_RUSER[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RUSER[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RID" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_RID[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RID[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RDATA" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_RDATA[31:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RDATA[31:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARUSER" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARUSER[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARUSER[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREGION" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARREGION[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARREGION[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARQOS" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARQOS[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARQOS[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARPROT" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARPROT[2:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARPROT[2:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARCACHE" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARCACHE[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARCACHE[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLOCK" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARLOCK[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARLOCK[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARBURST" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARBURST[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARBURST[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARSIZE" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARSIZE[2:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARSIZE[2:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLEN" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARLEN[7:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARLEN[7:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARID" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARID[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARID[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARADDR" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARADDR[63:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARADDR[63:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="group501" type="group">
+               <obj_property name="label">Write Channel</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BUSER" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_BUSER[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_BUSER[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BID" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_BID[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_BID[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BRESP" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_BRESP[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_BRESP[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WUSER" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_WUSER[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WUSER[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WID" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_WID[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WID[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WSTRB" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_WSTRB[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WSTRB[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WDATA" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_WDATA[31:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WDATA[31:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWUSER" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWUSER[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWUSER[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREGION" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWREGION[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWREGION[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWQOS" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWQOS[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWQOS[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWPROT" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWPROT[2:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWPROT[2:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWCACHE" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWCACHE[3:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWCACHE[3:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLOCK" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWLOCK[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWLOCK[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWBURST" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWBURST[1:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWBURST[1:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWSIZE" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWSIZE[2:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWSIZE[2:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLEN" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWLEN[7:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWLEN[7:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWID" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWID[0:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWID[0:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWADDR" type="array">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWADDR[63:0]</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWADDR[63:0]</obj_property>
+                  <obj_property name="Radix">HEXRADIX</obj_property>
+               </wvobject>
+            </wvobject>
+            <wvobject fp_name="group502" type="group">
+               <obj_property name="label">Handshakes</obj_property>
+               <obj_property name="DisplayName">label</obj_property>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BREADY" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_BREADY</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_BREADY</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BVALID" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_BVALID</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_BVALID</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RLAST" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_RLAST</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RLAST</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RREADY" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_RREADY</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RREADY</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RVALID" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_RVALID</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_RVALID</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREADY" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARREADY</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARREADY</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARVALID" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_ARVALID</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_ARVALID</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WLAST" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_WLAST</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WLAST</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WREADY" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_WREADY</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WREADY</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WVALID" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_WVALID</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_WVALID</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREADY" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWREADY</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWREADY</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+               <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWVALID" type="logic">
+                  <obj_property name="ElementShortName">m_axi_gmem_AWVALID</obj_property>
+                  <obj_property name="ObjectShortName">m_axi_gmem_AWVALID</obj_property>
+                  <obj_property name="CustomSignalColor">#ffff00</obj_property>
+                  <obj_property name="UseCustomSignalColor">true</obj_property>
+               </wvobject>
+            </wvobject>
+         </wvobject>
+         <wvobject fp_name="group548" type="group">
+            <obj_property name="label">input_r__output_r__stage_id__return(axi_slave)</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/interrupt" type="logic">
+               <obj_property name="ElementShortName">interrupt</obj_property>
+               <obj_property name="ObjectShortName">interrupt</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BRESP" type="array">
+               <obj_property name="ElementShortName">s_axi_control_BRESP[1:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_BRESP[1:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BREADY" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_BREADY</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_BREADY</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BVALID" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_BVALID</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_BVALID</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RRESP" type="array">
+               <obj_property name="ElementShortName">s_axi_control_RRESP[1:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_RRESP[1:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RDATA" type="array">
+               <obj_property name="ElementShortName">s_axi_control_RDATA[31:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_RDATA[31:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RREADY" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_RREADY</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_RREADY</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RVALID" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_RVALID</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_RVALID</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARREADY" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_ARREADY</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_ARREADY</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARVALID" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_ARVALID</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_ARVALID</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARADDR" type="array">
+               <obj_property name="ElementShortName">s_axi_control_ARADDR[5:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_ARADDR[5:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WSTRB" type="array">
+               <obj_property name="ElementShortName">s_axi_control_WSTRB[3:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_WSTRB[3:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WDATA" type="array">
+               <obj_property name="ElementShortName">s_axi_control_WDATA[31:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_WDATA[31:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WREADY" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_WREADY</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_WREADY</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WVALID" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_WVALID</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_WVALID</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWREADY" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_AWREADY</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_AWREADY</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWVALID" type="logic">
+               <obj_property name="ElementShortName">s_axi_control_AWVALID</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_AWVALID</obj_property>
+               <obj_property name="CustomSignalColor">#ffff00</obj_property>
+               <obj_property name="UseCustomSignalColor">true</obj_property>
+            </wvobject>
+            <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWADDR" type="array">
+               <obj_property name="ElementShortName">s_axi_control_AWADDR[5:0]</obj_property>
+               <obj_property name="ObjectShortName">s_axi_control_AWADDR[5:0]</obj_property>
+               <obj_property name="Radix">HEXRADIX</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="group567" type="group">
+         <obj_property name="label">Reset</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_rst_n" type="logic">
+            <obj_property name="ElementShortName">ap_rst_n</obj_property>
+            <obj_property name="ObjectShortName">ap_rst_n</obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject fp_name="group569" type="group">
+         <obj_property name="label">Clock</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject fp_name="/apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_clk" type="logic">
+            <obj_property name="ElementShortName">ap_clk</obj_property>
+            <obj_property name="ObjectShortName">ap_clk</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+</wave_config>

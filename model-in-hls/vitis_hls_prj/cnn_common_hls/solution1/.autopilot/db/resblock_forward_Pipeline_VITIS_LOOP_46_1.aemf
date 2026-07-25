@@ -1,0 +1,1099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1783458888138">
+  <ports id="1" name="input_r" type="PortType" coreName="RAM" coreId="875585330" bitwidth="8" iftype="IfTypeRegister" arraysize="5120">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="2" name="M1_cast" type="PortType" coreId="909260083" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="3" name="rounding" type="PortType" originalName="rounding" coreId="942759732" bitwidth="64">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="4" name="sh_prom6_i_i" type="PortType" coreId="942759732" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="5" name="sh_prom10_i_i" type="PortType" coreId="842412597" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="6" name="cmp_i_i" type="PortType" coreId="842347359" bitwidth="1">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="7" name="M2_cast" type="PortType" coreId="1601200424" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="8" name="rounding_1" type="PortType" originalName="rounding" coreId="1852383271" bitwidth="64">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="9" name="sh_prom6_i16_i" type="PortType" coreId="1630019628" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="10" name="sh_prom10_i21_i" type="PortType" coreId="1768713801" bitwidth="32">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="11" name="cmp_i8_i" type="PortType" coreId="1918986355" bitwidth="1">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="12" name="scratch2" type="PortType" coreName="RAM" coreId="1818455657" bitwidth="8" iftype="IfTypeRegister" arraysize="5120">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="13" name="scratch1" type="PortType" coreName="RAM" coreId="4294967294" bitwidth="8" direction="DirOut" iftype="IfTypeRegister" arraysize="5120">
+    <dataInputObjs>getelementptr</dataInputObjs>
+  </ports>
+  <edges id="96" source_obj="//@ports.10" sink_obj="//@blocks.0/@node_objs.1"/>
+  <edges id="99" source_obj="//@ports.9" sink_obj="//@blocks.0/@node_objs.2"/>
+  <edges id="101" source_obj="//@ports.8" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="104" source_obj="//@ports.7" sink_obj="//@blocks.0/@node_objs.4"/>
+  <edges id="106" source_obj="//@ports.6" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="108" source_obj="//@ports.5" sink_obj="//@blocks.0/@node_objs.6"/>
+  <edges id="110" source_obj="//@ports.4" sink_obj="//@blocks.0/@node_objs.7"/>
+  <edges id="112" source_obj="//@ports.3" sink_obj="//@blocks.0/@node_objs.8"/>
+  <edges id="114" source_obj="//@ports.2" sink_obj="//@blocks.0/@node_objs.9"/>
+  <edges id="116" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.10"/>
+  <edges id="117" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.0/@node_objs.11"/>
+  <edges id="118" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.12"/>
+  <edges id="119" source_obj="//@blocks.0/@node_objs.5" sink_obj="//@blocks.0/@node_objs.13"/>
+  <edges id="120" source_obj="//@blocks.0/@node_objs.7" sink_obj="//@blocks.0/@node_objs.14"/>
+  <edges id="121" source_obj="//@blocks.0/@node_objs.8" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="122" source_obj="//@blocks.0/@node_objs.10" sink_obj="//@blocks.0/@node_objs.16"/>
+  <edges id="125" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.17"/>
+  <edges id="126" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.0" sink_obj="//@blocks.0/@node_objs.18"/>
+  <edges id="127" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.0"/>
+  <edges id="128" source_obj="//@regions.0/@basic_blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.1"/>
+  <edges id="131" source_obj="//@regions.0/@basic_blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.2"/>
+  <edges id="134" source_obj="//@regions.0/@basic_blocks.0/@node_objs.1" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.3"/>
+  <edges id="135" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.1" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.3"/>
+  <edges id="136" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.3"/>
+  <edges id="137" source_obj="//@regions.0/@basic_blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.0"/>
+  <edges id="138" source_obj="//@ports.11" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.1"/>
+  <edges id="141" source_obj="//@regions.0/@basic_blocks.1/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.1"/>
+  <edges id="142" source_obj="//@regions.0/@basic_blocks.1/@node_objs.1" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.2"/>
+  <edges id="143" source_obj="//@regions.0/@basic_blocks.1/@node_objs.2" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.3"/>
+  <edges id="144" source_obj="//@regions.0/@basic_blocks.1/@node_objs.3" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.4"/>
+  <edges id="147" source_obj="//@ports.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.5"/>
+  <edges id="149" source_obj="//@regions.0/@basic_blocks.1/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.5"/>
+  <edges id="150" source_obj="//@regions.0/@basic_blocks.1/@node_objs.5" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.6"/>
+  <edges id="151" source_obj="//@regions.0/@basic_blocks.1/@node_objs.6" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.7"/>
+  <edges id="152" source_obj="//@regions.0/@basic_blocks.1/@node_objs.7" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.8"/>
+  <edges id="155" source_obj="//@regions.0/@basic_blocks.1/@node_objs.4" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.9"/>
+  <edges id="156" source_obj="//@regions.0/@basic_blocks.1/@node_objs.9" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.10"/>
+  <edges id="157" source_obj="//@blocks.0/@node_objs.16" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.10"/>
+  <edges id="158" source_obj="//@regions.0/@basic_blocks.1/@node_objs.10" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.11"/>
+  <edges id="161" source_obj="//@regions.0/@basic_blocks.1/@node_objs.10" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.12"/>
+  <edges id="164" source_obj="//@regions.0/@basic_blocks.1/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.13"/>
+  <edges id="165" source_obj="//@blocks.0/@node_objs.9" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.13"/>
+  <edges id="166" source_obj="//@regions.0/@basic_blocks.1/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.14"/>
+  <edges id="167" source_obj="//@blocks.0/@node_objs.9" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.14"/>
+  <edges id="168" source_obj="//@regions.0/@basic_blocks.1/@node_objs.12" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.15"/>
+  <edges id="169" source_obj="//@regions.0/@basic_blocks.1/@node_objs.14" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.15"/>
+  <edges id="170" source_obj="//@regions.0/@basic_blocks.1/@node_objs.13" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.15"/>
+  <edges id="171" source_obj="//@regions.0/@basic_blocks.1/@node_objs.15" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.16"/>
+  <edges id="172" source_obj="//@blocks.0/@node_objs.15" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.16"/>
+  <edges id="173" source_obj="//@regions.0/@basic_blocks.1/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.17"/>
+  <edges id="174" source_obj="//@blocks.0/@node_objs.14" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.17"/>
+  <edges id="175" source_obj="//@blocks.0/@node_objs.6" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.18"/>
+  <edges id="176" source_obj="//@regions.0/@basic_blocks.1/@node_objs.16" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.18"/>
+  <edges id="177" source_obj="//@regions.0/@basic_blocks.1/@node_objs.17" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.18"/>
+  <edges id="178" source_obj="//@regions.0/@basic_blocks.1/@node_objs.18" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.19"/>
+  <edges id="179" source_obj="//@regions.0/@basic_blocks.1/@node_objs.8" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.20"/>
+  <edges id="180" source_obj="//@regions.0/@basic_blocks.1/@node_objs.20" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.21"/>
+  <edges id="181" source_obj="//@blocks.0/@node_objs.13" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.21"/>
+  <edges id="182" source_obj="//@regions.0/@basic_blocks.1/@node_objs.21" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.22"/>
+  <edges id="184" source_obj="//@regions.0/@basic_blocks.1/@node_objs.21" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.23"/>
+  <edges id="186" source_obj="//@regions.0/@basic_blocks.1/@node_objs.22" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.24"/>
+  <edges id="187" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.24"/>
+  <edges id="188" source_obj="//@regions.0/@basic_blocks.1/@node_objs.22" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.25"/>
+  <edges id="189" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.25"/>
+  <edges id="190" source_obj="//@regions.0/@basic_blocks.1/@node_objs.23" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.26"/>
+  <edges id="191" source_obj="//@regions.0/@basic_blocks.1/@node_objs.25" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.26"/>
+  <edges id="192" source_obj="//@regions.0/@basic_blocks.1/@node_objs.24" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.26"/>
+  <edges id="193" source_obj="//@regions.0/@basic_blocks.1/@node_objs.26" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.27"/>
+  <edges id="194" source_obj="//@blocks.0/@node_objs.12" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.27"/>
+  <edges id="195" source_obj="//@regions.0/@basic_blocks.1/@node_objs.22" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.28"/>
+  <edges id="196" source_obj="//@blocks.0/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.28"/>
+  <edges id="197" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.29"/>
+  <edges id="198" source_obj="//@regions.0/@basic_blocks.1/@node_objs.27" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.29"/>
+  <edges id="199" source_obj="//@regions.0/@basic_blocks.1/@node_objs.28" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.29"/>
+  <edges id="200" source_obj="//@regions.0/@basic_blocks.1/@node_objs.29" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.30"/>
+  <edges id="201" source_obj="//@regions.0/@basic_blocks.1/@node_objs.29" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.31"/>
+  <edges id="202" source_obj="//@regions.0/@basic_blocks.1/@node_objs.30" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.32"/>
+  <edges id="205" source_obj="//@regions.0/@basic_blocks.1/@node_objs.18" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.33"/>
+  <edges id="206" source_obj="//@regions.0/@basic_blocks.1/@node_objs.31" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.34"/>
+  <edges id="209" source_obj="//@regions.0/@basic_blocks.1/@node_objs.32" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.35"/>
+  <edges id="210" source_obj="//@regions.0/@basic_blocks.1/@node_objs.19" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.35"/>
+  <edges id="211" source_obj="//@regions.0/@basic_blocks.1/@node_objs.34" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.36"/>
+  <edges id="212" source_obj="//@regions.0/@basic_blocks.1/@node_objs.33" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.36"/>
+  <edges id="215" source_obj="//@regions.0/@basic_blocks.1/@node_objs.35" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.37"/>
+  <edges id="218" source_obj="//@regions.0/@basic_blocks.1/@node_objs.37" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.38"/>
+  <edges id="221" source_obj="//@regions.0/@basic_blocks.1/@node_objs.36" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.38"/>
+  <edges id="224" source_obj="//@regions.0/@basic_blocks.1/@node_objs.38" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.39"/>
+  <edges id="229" source_obj="//@regions.0/@basic_blocks.1/@node_objs.39" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.40"/>
+  <edges id="232" source_obj="//@regions.0/@basic_blocks.1/@node_objs.38" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.41"/>
+  <edges id="233" source_obj="//@regions.0/@basic_blocks.1/@node_objs.40" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.42"/>
+  <edges id="236" source_obj="//@regions.0/@basic_blocks.1/@node_objs.41" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.42"/>
+  <edges id="237" source_obj="//@regions.0/@basic_blocks.1/@node_objs.43" sink_obj="//@ports.12"/>
+  <edges id="239" source_obj="//@regions.0/@basic_blocks.1/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.43"/>
+  <edges id="240" source_obj="//@regions.0/@basic_blocks.1/@node_objs.42" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.44"/>
+  <edges id="241" source_obj="//@regions.0/@basic_blocks.1/@node_objs.43" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.44"/>
+  <edges id="242" source_obj="//@regions.0/@basic_blocks.0/@node_objs.2" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.45"/>
+  <edges id="243" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.45"/>
+  <edges id="244" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.46"/>
+  <edges id="265" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@regions.0/@basic_blocks.0"/>
+  <edges id="266" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.0" sink_obj="//@blocks.1"/>
+  <edges id="267" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.0" sink_obj="//@regions.0/@basic_blocks.1"/>
+  <edges id="268" edge_type="CtrlEdge" source_obj="//@regions.0/@basic_blocks.1" sink_obj="//@regions.0/@basic_blocks.0" is_back_edge="1"/>
+  <edges id="269" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.17" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.0"/>
+  <edges id="270" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.17" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.45"/>
+  <edges id="271" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.1/@node_objs.45"/>
+  <blocks id="33" name="newFuncRoot" type="BlockType">
+    <controlOutputObjs>for.body.i3</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="14" name="i_1" originalName="i" coreId="1852793632" bitwidth="13" opcode="alloca" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="15" name="cmp_i8_i_read" coreId="1852793632" bitwidth="1" opcode="read" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+      <dataInputObjs>cmp_i8_i</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="16" name="sh_prom10_i21_i_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+      <dataInputObjs>sh_prom10_i21_i</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="17" name="sh_prom6_i16_i_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
+      <dataInputObjs>sh_prom6_i16_i</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="18" name="rounding_1_read" coreId="1852793632" bitwidth="64" opcode="read" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+      <dataInputObjs>rounding_1</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>sub</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="19" name="M2_cast_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+      <dataInputObjs>M2_cast</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="20" name="cmp_i_i_read" coreId="1852793632" bitwidth="1" opcode="read" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+      <dataInputObjs>cmp_i_i</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="21" name="sh_prom10_i_i_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
+      <dataInputObjs>sh_prom10_i_i</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="22" name="sh_prom6_i_i_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+      <dataInputObjs>sh_prom6_i_i</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="23" name="rounding_read" coreId="1852793632" bitwidth="64" opcode="read" m_display="0" m_topoIndex="10" m_clusterGroupNumber="-1">
+      <dataInputObjs>rounding</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>sub</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="24" name="M1_cast_read" coreId="1852793632" bitwidth="32" opcode="read" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+      <dataInputObjs>M1_cast</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="25" name="sh_prom10_i21_i_cast" rtlName="sh_prom10_i21_i_cast_fu_189_p1" coreId="1852793632" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>shl</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="26" name="sh_prom6_i16_i_cast" rtlName="sh_prom6_i16_i_cast_fu_193_p1" coreId="1852793632" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>ashr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="27" name="M2_cast_cast" rtlName="M2_cast_cast_fu_197_p1" coreId="1852793632" bitwidth="41" opcode="sext" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>mul</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="28" name="sh_prom10_i_i_cast" rtlName="sh_prom10_i_i_cast_fu_201_p1" coreId="1852793632" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>shl</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="29" name="sh_prom6_i_i_cast" rtlName="sh_prom6_i_i_cast_fu_205_p1" coreId="1852793632" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>ashr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="30" name="M1_cast_cast" rtlName="M1_cast_cast_fu_209_p1" coreId="1852793632" bitwidth="41" opcode="sext" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>mul</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="31" name="i_1_write_ln0" coreId="1852793632" opcode="store" m_display="0" m_delay="1.61" m_topoIndex="18" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="32" name="br_ln0" coreId="1852793632" opcode="br" m_display="0" m_topoIndex="19" m_clusterGroupNumber="-1">
+      <controlInputObjs>for.body.i3</controlInputObjs>
+    </node_objs>
+  </blocks>
+  <blocks id="91" name="for.body.i11.preheader.exitStub" type="BlockType">
+    <controlInputObjs>for.body.i3</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="90" name="_ln0" coreId="540221543" opcode="ret" nodeLabel="7.0" m_display="0" m_topoIndex="66" m_clusterGroupNumber="-1"/>
+  </blocks>
+  <regions anchor_node="-1" region_type="8" interval="1" typeName="Pipeline" iiViolation="" id="330" pipe_depth="9" RegionName="VITIS_LOOP_46_1">
+    <basic_blocks id="40" name="for.body.i3" type="BlockType">
+      <controlInputObjs>newFuncRoot</controlInputObjs>
+      <controlInputObjs>for.body.i3.split_ifconv</controlInputObjs>
+      <controlOutputObjs>br</controlOutputObjs>
+      <controlOutputObjs>br</controlOutputObjs>
+      <controlOutputObjs>for.body.i11.preheader.exitStub</controlOutputObjs>
+      <controlOutputObjs>for.body.i3.split_ifconv</controlOutputObjs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="34" name="i" lineNumber="46" originalName="i" fileName="../common/add_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="add_ref" bitwidth="13" opcode="load" m_display="0" m_topoIndex="20" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataOutputObjs>icmp</dataOutputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+        <dataOutputObjs>zext</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="36" name="icmp_ln46" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." rtlName="icmp_ln46_fu_221_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="add_ref" bitwidth="1" opcode="icmp" m_display="0" m_delay="2.04" m_topoIndex="21" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>load</dataInputObjs>
+        <dataOutputObjs>br</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="38" name="add_ln46" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." rtlName="add_ln46_fu_227_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="add_ref" bitwidth="13" opcode="add" m_display="0" m_delay="2.13" m_topoIndex="22" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>load</dataInputObjs>
+        <dataOutputObjs>store</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="39" name="br_ln46" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="add_ref" opcode="br" m_display="0" m_topoIndex="23" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>icmp</dataInputObjs>
+        <controlInputObjs>for.body.i3.split_ifconv</controlInputObjs>
+        <controlInputObjs>for.body.i11.preheader.exitStub</controlInputObjs>
+      </node_objs>
+      <fileValidLineNumbers fileName="../common/add_ref.c">
+        <validLinenumbers>46</validLinenumbers>
+      </fileValidLineNumbers>
+    </basic_blocks>
+    <basic_blocks id="89" name="for.body.i3.split_ifconv" type="BlockType">
+      <controlInputObjs>for.body.i3</controlInputObjs>
+      <controlOutputObjs>br</controlOutputObjs>
+      <controlOutputObjs>for.body.i3</controlOutputObjs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="41" name="i_1_cast" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." rtlName="i_1_cast_fu_233_p1" coreId="1852793632" contextFuncName="add_ref" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="24" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>load</dataInputObjs>
+        <dataOutputObjs>getelementptr</dataOutputObjs>
+        <dataOutputObjs>getelementptr</dataOutputObjs>
+        <dataOutputObjs>getelementptr</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="43" name="scratch2_addr" lineNumber="47" fileName="../common/add_ref.c" fileDirectory=".." coreId="1768107834" contextFuncName="add_ref" bitwidth="13" opcode="getelementptr" m_display="0" m_topoIndex="25" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="47" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>scratch2</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>load</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="44" name="scratch2_load" lineNumber="47" fileName="../common/add_ref.c" fileDirectory=".." coreName="RAM" implIndex="auto" control="no" opType="ram" coreId="82" contextFuncName="add_ref" bitwidth="8" opcode="load" nodeLatency="1" m_display="0" m_delay="3.25" m_topoIndex="26" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="47" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>getelementptr</dataInputObjs>
+        <dataOutputObjs>zext</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="45" name="zext_ln47" lineNumber="47" fileName="../common/add_ref.c" fileDirectory=".." rtlName="zext_ln47_fu_244_p1" coreId="1330782752" contextFuncName="add_ref" bitwidth="9" opcode="zext" nodeLabel="1.0" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="47" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>load</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="46" name="a" lineNumber="47" originalName="a" fileName="../common/add_ref.c" fileDirectory=".." rtlName="a_fu_248_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="add_ref" bitwidth="9" opcode="add" nodeLabel="1.0" m_display="0" m_delay="2.11" m_topoIndex="31" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="47" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>sext</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="47" name="input_addr" lineNumber="48" fileName="../common/add_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="add_ref" bitwidth="13" opcode="getelementptr" m_display="0" m_topoIndex="27" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="48" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>input_r</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>load</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="48" name="input_load" lineNumber="48" fileName="../common/add_ref.c" fileDirectory=".." coreName="RAM" implIndex="auto" control="no" opType="ram" coreId="82" contextFuncName="add_ref" bitwidth="8" opcode="load" nodeLatency="1" m_display="0" m_delay="3.25" m_topoIndex="28" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="48" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>getelementptr</dataInputObjs>
+        <dataOutputObjs>zext</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="49" name="zext_ln48" lineNumber="48" fileName="../common/add_ref.c" fileDirectory=".." rtlName="zext_ln48_fu_254_p1" coreId="1852793632" contextFuncName="add_ref" bitwidth="9" opcode="zext" nodeLabel="1.0" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="48" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>load</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="50" name="b" lineNumber="48" originalName="b" fileName="../common/add_ref.c" fileDirectory=".." rtlName="b_fu_258_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="add_ref" bitwidth="9" opcode="add" nodeLabel="1.0" m_display="0" m_delay="2.11" m_topoIndex="33" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="48" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>sext</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="51" name="sext_ln11" lineNumber="11" fileName="../common/add_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="multiply_by_quantized_multiplier" bitwidth="41" opcode="sext" nodeLabel="2.0" m_display="0" m_topoIndex="34" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>mul</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="52" name="prod" lineNumber="11" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="mul_9s_32s_41_2_1_U57" coreName="Multiplier" implIndex="auto" control="no" opType="mul" coreId="3" contextFuncName="multiply_by_quantized_multiplier" bitwidth="41" opcode="mul" nodeLabel="2.0" nodeLatency="1" m_display="0" m_delay="6.86" m_topoIndex="35" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataOutputObjs>sext</dataOutputObjs>
+        <dataOutputObjs>bitselect</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="53" name="sext_ln11_2" lineNumber="11" fileName="../common/add_ref.c" fileDirectory=".." rtlName="sext_ln11_2_fu_280_p1" coreId="1668571506" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="sext" nodeLabel="4.0" m_display="0" m_topoIndex="38" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>mul</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+        <dataOutputObjs>sub</dataOutputObjs>
+        <dataOutputObjs>shl</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="54" name="tmp" lineNumber="15" fileName="../common/add_ref.c" fileDirectory=".." rtlName="tmp_fu_306_p3" coreId="1953067621" contextFuncName="multiply_by_quantized_multiplier" bitwidth="1" opcode="bitselect" nodeLabel="5.0" m_display="0" m_topoIndex="44" m_clusterGroupNumber="1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="15" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>mul</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="55" name="prod_4" lineNumber="16" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_4_fu_283_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="add" nodeLabel="4.0" m_display="0" m_delay="3.56" m_topoIndex="39" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="16" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="56" name="prod_5" lineNumber="18" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_5_fu_288_p2" coreName="Adder" implIndex="fabric" control="no" opType="sub" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="sub" nodeLabel="4.0" m_display="0" m_delay="3.56" m_topoIndex="40" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="18" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="57" name="prod_6" lineNumber="15" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_6_fu_313_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="select" nodeLabel="5.0" m_display="0" m_topoIndex="45" m_clusterGroupNumber="1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="15" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>bitselect</dataInputObjs>
+        <dataInputObjs>sub</dataInputObjs>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>ashr</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="58" name="ashr_ln20" lineNumber="20" fileName="../common/add_ref.c" fileDirectory=".." rtlName="ashr_ln20_fu_319_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="ashr" coreId="75" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="ashr" nodeLabel="5.0" m_display="0" m_delay="4.27" m_topoIndex="46" m_clusterGroupNumber="1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="20" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="59" name="shl_ln22" lineNumber="22" fileName="../common/add_ref.c" fileDirectory=".." rtlName="shl_ln22_fu_342_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="shl" coreId="75" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="shl" nodeLabel="6.0" m_display="0" m_topoIndex="50" m_clusterGroupNumber="2">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="60" name="select_ln22" lineNumber="22" fileName="../common/add_ref.c" fileDirectory=".." rtlName="select_ln22_fu_346_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="select" nodeLabel="6.0" m_display="0" m_delay="4.29" m_topoIndex="51" m_clusterGroupNumber="2">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>read</dataInputObjs>
+        <dataInputObjs>ashr</dataInputObjs>
+        <dataInputObjs>shl</dataInputObjs>
+        <dataOutputObjs>trunc</dataOutputObjs>
+        <dataOutputObjs>trunc</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="61" name="aq" lineNumber="22" originalName="aq" fileName="../common/add_ref.c" fileDirectory=".." rtlName="aq_fu_352_p1" coreId="1281314130" contextFuncName="multiply_by_quantized_multiplier" bitwidth="32" opcode="trunc" nodeLabel="6.0" m_display="0" m_topoIndex="52" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="62" name="sext_ln11_3" lineNumber="11" fileName="../common/add_ref.c" fileDirectory=".." coreId="0" contextFuncName="multiply_by_quantized_multiplier" bitwidth="41" opcode="sext" nodeLabel="2.0" m_display="0" m_topoIndex="36" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>mul</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="63" name="prod_7" lineNumber="11" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="mul_9s_32s_41_2_1_U58" coreName="Multiplier" implIndex="auto" control="no" opType="mul" coreId="3" contextFuncName="multiply_by_quantized_multiplier" bitwidth="41" opcode="mul" nodeLabel="2.0" nodeLatency="1" m_display="0" m_delay="6.86" m_topoIndex="37" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataOutputObjs>sext</dataOutputObjs>
+        <dataOutputObjs>bitselect</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="64" name="sext_ln11_4" lineNumber="11" fileName="../common/add_ref.c" fileDirectory=".." rtlName="sext_ln11_4_fu_293_p1" coreId="1601399912" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="sext" nodeLabel="4.0" m_display="0" m_topoIndex="41" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>mul</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+        <dataOutputObjs>sub</dataOutputObjs>
+        <dataOutputObjs>shl</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="65" name="tmp_3" lineNumber="15" fileName="../common/add_ref.c" fileDirectory=".." rtlName="tmp_3_fu_324_p3" coreId="1701601909" contextFuncName="multiply_by_quantized_multiplier" bitwidth="1" opcode="bitselect" nodeLabel="5.0" m_display="0" m_topoIndex="47" m_clusterGroupNumber="3">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="15" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>mul</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="66" name="prod_8" lineNumber="16" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_8_fu_296_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="add" nodeLabel="4.0" m_display="0" m_delay="3.56" m_topoIndex="42" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="16" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="67" name="prod_9" lineNumber="18" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_9_fu_301_p2" coreName="Adder" implIndex="fabric" control="no" opType="sub" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="sub" nodeLabel="4.0" m_display="0" m_delay="3.56" m_topoIndex="43" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="18" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="68" name="prod_10" lineNumber="15" originalName="prod" fileName="../common/add_ref.c" fileDirectory=".." rtlName="prod_10_fu_331_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="select" nodeLabel="5.0" m_display="0" m_topoIndex="48" m_clusterGroupNumber="3">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="15" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>bitselect</dataInputObjs>
+        <dataInputObjs>sub</dataInputObjs>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>ashr</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="69" name="ashr_ln20_1" lineNumber="20" fileName="../common/add_ref.c" fileDirectory=".." rtlName="ashr_ln20_1_fu_337_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="ashr" coreId="75" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="ashr" nodeLabel="5.0" m_display="0" m_delay="4.27" m_topoIndex="49" m_clusterGroupNumber="3">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="20" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="70" name="shl_ln22_1" lineNumber="22" fileName="../common/add_ref.c" fileDirectory=".." rtlName="shl_ln22_1_fu_356_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="shl" coreId="75" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="shl" nodeLabel="6.0" m_display="0" m_topoIndex="53" m_clusterGroupNumber="4">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>sext</dataInputObjs>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="71" name="select_ln22_1" lineNumber="22" fileName="../common/add_ref.c" fileDirectory=".." rtlName="select_ln22_1_fu_360_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="select" nodeLabel="6.0" m_display="0" m_delay="4.29" m_topoIndex="54" m_clusterGroupNumber="4">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>read</dataInputObjs>
+        <dataInputObjs>ashr</dataInputObjs>
+        <dataInputObjs>shl</dataInputObjs>
+        <dataOutputObjs>trunc</dataOutputObjs>
+        <dataOutputObjs>trunc</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="72" name="bq" lineNumber="22" originalName="bq" fileName="../common/add_ref.c" fileDirectory=".." rtlName="bq_fu_366_p1" coreId="2036689696" contextFuncName="multiply_by_quantized_multiplier" bitwidth="32" opcode="trunc" nodeLabel="6.0" m_display="0" m_topoIndex="55" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="22" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="73" name="trunc_ln53" lineNumber="53" fileName="../common/add_ref.c" fileDirectory=".." rtlName="trunc_ln53_fu_370_p1" coreId="1629890917" contextFuncName="add_ref" bitwidth="31" opcode="trunc" nodeLabel="6.0" m_display="0" m_topoIndex="56" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="74" name="add_ln53" lineNumber="53" fileName="../common/add_ref.c" fileDirectory=".." rtlName="add_ln53_fu_378_p2" coreName="TAddSub" implIndex="tadder" control="no" opType="all" coreId="10" contextFuncName="add_ref" bitwidth="32" opcode="add" nodeLabel="7.0" m_display="0" m_topoIndex="58" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>trunc</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="75" name="trunc_ln53_1" lineNumber="53" fileName="../common/add_ref.c" fileDirectory=".." rtlName="trunc_ln53_1_fu_374_p1" coreId="1797268061" contextFuncName="add_ref" bitwidth="31" opcode="trunc" nodeLabel="6.0" m_display="0" m_topoIndex="57" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="76" name="add_ln53_1" lineNumber="53" fileName="../common/add_ref.c" fileDirectory=".." rtlName="add_ln53_1_fu_383_p2" coreName="TAddSub" implIndex="tadder" control="no" opType="all" coreId="10" contextFuncName="add_ref" bitwidth="31" opcode="add" nodeLabel="7.0" m_display="0" m_topoIndex="59" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>trunc</dataInputObjs>
+        <dataOutputObjs>add</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="77" name="q" lineNumber="53" originalName="q" fileName="../common/add_ref.c" fileDirectory=".." rtlName="q_fu_388_p2" coreName="TAddSub" implIndex="tadder" control="no" opType="all" coreId="10" contextFuncName="add_ref" bitwidth="32" opcode="add" nodeLabel="7.0" m_display="0" m_delay="4.5" m_topoIndex="60" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataInputObjs>trunc</dataInputObjs>
+        <dataOutputObjs>bitselect</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="78" name="add_ln53_3" lineNumber="53" fileName="../common/add_ref.c" fileDirectory=".." rtlName="add_ln53_3_fu_393_p2" coreName="TAddSub" implIndex="tadder" control="no" opType="all" coreId="10" contextFuncName="add_ref" bitwidth="31" opcode="add" nodeLabel="7.0" m_display="0" m_delay="4.47" m_topoIndex="61" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="53" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataInputObjs>trunc</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="79" name="tmp_4" lineNumber="55" fileName="../common/add_ref.c" fileDirectory=".." rtlName="tmp_4_fu_398_p3" coreId="0" contextFuncName="add_ref" bitwidth="1" opcode="bitselect" nodeLabel="7.0" m_display="0" m_topoIndex="62" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="55" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="80" name="q_2" lineNumber="55" originalName="q" fileName="../common/add_ref.c" fileDirectory=".." rtlName="q_2_fu_406_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="add_ref" bitwidth="31" opcode="select" nodeLabel="7.0" m_display="0" m_delay="0.94" m_topoIndex="63" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="55" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>bitselect</dataInputObjs>
+        <dataInputObjs>add</dataInputObjs>
+        <dataOutputObjs>partselect</dataOutputObjs>
+        <dataOutputObjs>trunc</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="81" name="tmp_5" lineNumber="56" fileName="../common/add_ref.c" fileDirectory=".." rtlName="tmp_5_reg_611" coreId="1852383273" contextFuncName="add_ref" bitwidth="23" opcode="partselect" nodeLabel="7.0" m_display="0" m_topoIndex="64" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="56" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>icmp</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="82" name="icmp_ln56" lineNumber="56" fileName="../common/add_ref.c" fileDirectory=".." rtlName="icmp_ln56_fu_428_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="add_ref" bitwidth="1" opcode="icmp" nodeLabel="8.0" m_display="0" m_delay="2.4" m_topoIndex="67" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="56" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>partselect</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="83" name="trunc_ln58" lineNumber="58" fileName="../common/add_ref.c" fileDirectory=".." rtlName="trunc_ln58_fu_424_p1" coreId="1869833586" contextFuncName="add_ref" bitwidth="8" opcode="trunc" nodeLabel="7.0" m_display="0" m_topoIndex="65" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="58" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataOutputObjs>select</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="84" name="select_ln58" lineNumber="58" fileName="../common/add_ref.c" fileDirectory=".." rtlName="scratch1_d0" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="add_ref" bitwidth="8" opcode="select" nodeLabel="8.0" m_display="0" m_delay="1.04" m_topoIndex="68" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="58" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>icmp</dataInputObjs>
+        <dataInputObjs>trunc</dataInputObjs>
+        <dataOutputObjs>store</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="85" name="scratch1_addr" lineNumber="58" fileName="../common/add_ref.c" fileDirectory=".." coreId="0" contextFuncName="add_ref" bitwidth="13" opcode="getelementptr" nodeLabel="8.0" m_display="0" m_topoIndex="69" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="58" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>zext</dataInputObjs>
+        <dataOutputObjs>scratch1</dataOutputObjs>
+        <dataOutputObjs>store</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="86" name="scratch1_addr_write_ln58" lineNumber="58" fileName="../common/add_ref.c" fileDirectory=".." coreName="RAM" implIndex="auto" control="no" opType="ram" coreId="82" contextFuncName="add_ref" opcode="store" nodeLabel="8.0" m_display="0" m_delay="3.25" m_topoIndex="70" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="58" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>select</dataInputObjs>
+        <dataInputObjs>getelementptr</dataInputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="87" name="i_1_write_ln46" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." coreId="1818587695" contextFuncName="add_ref" opcode="store" m_display="0" m_delay="1.61" m_topoIndex="29" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <dataInputObjs>add</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="88" name="br_ln46" lineNumber="46" fileName="../common/add_ref.c" fileDirectory=".." coreId="1629888622" contextFuncName="add_ref" opcode="br" nodeLabel="8.0" m_display="0" m_topoIndex="71" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="../common/add_ref.c" linenumber="46" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="add_ref"/>
+        <controlInputObjs>for.body.i3</controlInputObjs>
+      </node_objs>
+      <fileValidLineNumbers fileName="../common/add_ref.c">
+        <validLinenumbers>46</validLinenumbers>
+        <validLinenumbers>47</validLinenumbers>
+        <validLinenumbers>48</validLinenumbers>
+        <validLinenumbers>11</validLinenumbers>
+        <validLinenumbers>15</validLinenumbers>
+        <validLinenumbers>16</validLinenumbers>
+        <validLinenumbers>18</validLinenumbers>
+        <validLinenumbers>20</validLinenumbers>
+        <validLinenumbers>22</validLinenumbers>
+        <validLinenumbers>53</validLinenumbers>
+        <validLinenumbers>55</validLinenumbers>
+        <validLinenumbers>56</validLinenumbers>
+        <validLinenumbers>58</validLinenumbers>
+      </fileValidLineNumbers>
+    </basic_blocks>
+  </regions>
+  <ScheduleInfo time="0"/>
+  <ScheduleInfo time="1"/>
+  <ScheduleInfo time="2"/>
+  <ScheduleInfo time="3"/>
+  <ScheduleInfo time="4"/>
+  <ScheduleInfo time="5"/>
+  <ScheduleInfo time="6"/>
+  <ScheduleInfo time="7"/>
+  <ScheduleInfo time="8"/>
+  <regnodes realName="sh_prom10_i_i_cast_reg_485">
+    <nodeIds>28</nodeIds>
+  </regnodes>
+  <regnodes realName="i_1_cast_reg_504">
+    <nodeIds>41</nodeIds>
+  </regnodes>
+  <regnodes realName="cmp_i_i_read_reg_459">
+    <nodeIds>20</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_8_reg_571">
+    <nodeIds>66</nodeIds>
+  </regnodes>
+  <regnodes realName="trunc_ln53_reg_601">
+    <nodeIds>73</nodeIds>
+  </regnodes>
+  <regnodes realName="sext_ln11_2_reg_551">
+    <nodeIds>53</nodeIds>
+  </regnodes>
+  <regnodes realName="i_1_reg_441">
+    <nodeIds>14</nodeIds>
+  </regnodes>
+  <regnodes realName="cmp_i8_i_read_reg_448">
+    <nodeIds>15</nodeIds>
+  </regnodes>
+  <regnodes realName="icmp_ln46_reg_500">
+    <nodeIds>36</nodeIds>
+  </regnodes>
+  <regnodes realName="scratch2_addr_reg_509">
+    <nodeIds>43</nodeIds>
+  </regnodes>
+  <regnodes realName="ashr_ln20_1_reg_586">
+    <nodeIds>69</nodeIds>
+  </regnodes>
+  <regnodes realName="input_addr_reg_514">
+    <nodeIds>47</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_4_reg_556">
+    <nodeIds>55</nodeIds>
+  </regnodes>
+  <regnodes realName="b_reg_524">
+    <nodeIds>50</nodeIds>
+  </regnodes>
+  <regnodes realName="rounding_1_read_reg_453">
+    <nodeIds>18</nodeIds>
+  </regnodes>
+  <regnodes realName="sext_ln11_3_reg_534">
+    <nodeIds>62</nodeIds>
+  </regnodes>
+  <regnodes realName="M2_cast_cast_reg_480">
+    <nodeIds>27</nodeIds>
+  </regnodes>
+  <regnodes realName="aq_reg_591">
+    <nodeIds>61</nodeIds>
+  </regnodes>
+  <regnodes realName="M1_cast_cast_reg_495">
+    <nodeIds>30</nodeIds>
+  </regnodes>
+  <regnodes realName="trunc_ln53_1_reg_606">
+    <nodeIds>75</nodeIds>
+  </regnodes>
+  <regnodes realName="a_reg_519">
+    <nodeIds>46</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_7_reg_545">
+    <nodeIds>63</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_reg_539">
+    <nodeIds>52</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_5_reg_561">
+    <nodeIds>56</nodeIds>
+  </regnodes>
+  <regnodes realName="sext_ln11_4_reg_566">
+    <nodeIds>64</nodeIds>
+  </regnodes>
+  <regnodes realName="sh_prom6_i16_i_cast_reg_475">
+    <nodeIds>26</nodeIds>
+  </regnodes>
+  <regnodes realName="sh_prom6_i_i_cast_reg_490">
+    <nodeIds>29</nodeIds>
+  </regnodes>
+  <regnodes realName="sh_prom10_i21_i_cast_reg_470">
+    <nodeIds>25</nodeIds>
+  </regnodes>
+  <regnodes realName="bq_reg_596">
+    <nodeIds>72</nodeIds>
+  </regnodes>
+  <regnodes realName="ashr_ln20_reg_581">
+    <nodeIds>58</nodeIds>
+  </regnodes>
+  <regnodes realName="trunc_ln58_reg_616">
+    <nodeIds>83</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_9_reg_576">
+    <nodeIds>67</nodeIds>
+  </regnodes>
+  <regnodes realName="tmp_5_reg_611">
+    <nodeIds>81</nodeIds>
+  </regnodes>
+  <regnodes realName="rounding_read_reg_464">
+    <nodeIds>23</nodeIds>
+  </regnodes>
+  <regnodes realName="sext_ln11_reg_529">
+    <nodeIds>51</nodeIds>
+  </regnodes>
+  <expressionNodes realName="bq_fu_366">
+    <nodeIds>72</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_3_fu_272">
+    <nodeIds>62</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln53_3_fu_393">
+    <nodeIds>78</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="a_fu_248">
+    <nodeIds>46</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_4_fu_398">
+    <nodeIds>79</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln53_fu_370">
+    <nodeIds>73</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln56_fu_428">
+    <nodeIds>82</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="ashr_ln20_1_fu_337">
+    <nodeIds>69</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_5_fu_288">
+    <nodeIds>56</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_4_fu_283">
+    <nodeIds>55</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sh_prom10_i_i_cast_fu_201">
+    <nodeIds>28</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_2_fu_280">
+    <nodeIds>53</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_8_fu_296">
+    <nodeIds>66</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_3_fu_324">
+    <nodeIds>65</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln47_fu_244">
+    <nodeIds>45</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sh_prom10_i21_i_cast_fu_189">
+    <nodeIds>25</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="i_1_fu_86">
+    <nodeIds>14</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="b_fu_258">
+    <nodeIds>50</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="scratch1_addr_gep_fu_176">
+    <nodeIds>85</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln22_1_fu_360">
+    <nodeIds>71</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="scratch2_addr_gep_fu_150">
+    <nodeIds>43</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_fu_306">
+    <nodeIds>54</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln48_fu_254">
+    <nodeIds>49</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_4_fu_293">
+    <nodeIds>64</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_5_fu_414">
+    <nodeIds>81</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln53_1_fu_374">
+    <nodeIds>75</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln53_fu_378">
+    <nodeIds>74</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="i_1_cast_fu_233">
+    <nodeIds>41</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="shl_ln22_fu_342">
+    <nodeIds>59</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sh_prom6_i_i_cast_fu_205">
+    <nodeIds>29</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="input_addr_gep_fu_163">
+    <nodeIds>47</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_9_fu_301">
+    <nodeIds>67</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="q_2_fu_406">
+    <nodeIds>80</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sh_prom6_i16_i_cast_fu_193">
+    <nodeIds>26</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="aq_fu_352">
+    <nodeIds>61</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln53_1_fu_383">
+    <nodeIds>76</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln58_fu_424">
+    <nodeIds>83</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln22_fu_346">
+    <nodeIds>60</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="q_fu_388">
+    <nodeIds>77</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln46_fu_227">
+    <nodeIds>38</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="shl_ln22_1_fu_356">
+    <nodeIds>70</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_6_fu_313">
+    <nodeIds>57</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="M1_cast_cast_fu_209">
+    <nodeIds>30</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_10_fu_331">
+    <nodeIds>68</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln58_fu_433">
+    <nodeIds>84</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="ashr_ln20_fu_319">
+    <nodeIds>58</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln46_fu_221">
+    <nodeIds>36</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_fu_264">
+    <nodeIds>51</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="M2_cast_cast_fu_197">
+    <nodeIds>27</nodeIds>
+  </expressionNodes>
+  <moduleNodes realName="grp_fu_267">
+    <nodeIds>52</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_fu_275">
+    <nodeIds>63</nodeIds>
+  </moduleNodes>
+  <ioNodes realName="M2_cast_read_read_fu_114">
+    <nodeIds>19</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln46_store_fu_239">
+    <nodeIds>87</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln0_store_fu_213">
+    <nodeIds>31</nodeIds>
+  </ioNodes>
+  <ioNodes realName="cmp_i8_i_read_read_fu_90">
+    <nodeIds>15</nodeIds>
+  </ioNodes>
+  <ioNodes realName="rounding_read_read_fu_138">
+    <nodeIds>23</nodeIds>
+  </ioNodes>
+  <ioNodes realName="sh_prom6_i_i_read_read_fu_132">
+    <nodeIds>22</nodeIds>
+  </ioNodes>
+  <ioNodes realName="rounding_1_read_read_fu_108">
+    <nodeIds>18</nodeIds>
+  </ioNodes>
+  <ioNodes realName="i_load_fu_218">
+    <nodeIds>34</nodeIds>
+  </ioNodes>
+  <ioNodes realName="M1_cast_read_read_fu_144">
+    <nodeIds>24</nodeIds>
+  </ioNodes>
+  <ioNodes realName="sh_prom10_i21_i_read_read_fu_96">
+    <nodeIds>16</nodeIds>
+  </ioNodes>
+  <ioNodes realName="cmp_i_i_read_read_fu_120">
+    <nodeIds>20</nodeIds>
+  </ioNodes>
+  <ioNodes realName="sh_prom6_i16_i_read_read_fu_102">
+    <nodeIds>17</nodeIds>
+  </ioNodes>
+  <ioNodes realName="sh_prom10_i_i_read_read_fu_126">
+    <nodeIds>21</nodeIds>
+  </ioNodes>
+  <memoryPorts dataString="input_r">
+    <nodeIds>48</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="scratch1">
+    <nodeIds>86</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="scratch2">
+    <nodeIds>44</nodeIds>
+  </memoryPorts>
+  <ioPorts name="M1_cast">
+    <contents name="read">
+      <nodeIds>24</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="M2_cast">
+    <contents name="read">
+      <nodeIds>19</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="cmp_i8_i">
+    <contents name="read">
+      <nodeIds>15</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="cmp_i_i">
+    <contents name="read">
+      <nodeIds>20</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="input_r(p0)">
+    <contents name="load">
+      <nodeIds>48</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="rounding">
+    <contents name="read">
+      <nodeIds>23</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="rounding_1">
+    <contents name="read">
+      <nodeIds>18</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="scratch1(p0)">
+    <contents name="store">
+      <nodeIds>86</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="scratch2(p0)">
+    <contents name="load">
+      <nodeIds>44</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="sh_prom10_i21_i">
+    <contents name="read">
+      <nodeIds>16</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="sh_prom10_i_i">
+    <contents name="read">
+      <nodeIds>21</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="sh_prom6_i16_i">
+    <contents name="read">
+      <nodeIds>17</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="sh_prom6_i_i">
+    <contents name="read">
+      <nodeIds>22</nodeIds>
+    </contents>
+  </ioPorts>
+  <fsm>
+    <states id="1">
+      <operations id="14" stage="1" latency="1"/>
+      <operations id="15" stage="1" latency="1"/>
+      <operations id="16" stage="1" latency="1"/>
+      <operations id="17" stage="1" latency="1"/>
+      <operations id="18" stage="1" latency="1"/>
+      <operations id="19" stage="1" latency="1"/>
+      <operations id="20" stage="1" latency="1"/>
+      <operations id="21" stage="1" latency="1"/>
+      <operations id="22" stage="1" latency="1"/>
+      <operations id="23" stage="1" latency="1"/>
+      <operations id="24" stage="1" latency="1"/>
+      <operations id="25" stage="1" latency="1"/>
+      <operations id="26" stage="1" latency="1"/>
+      <operations id="27" stage="1" latency="1"/>
+      <operations id="28" stage="1" latency="1"/>
+      <operations id="29" stage="1" latency="1"/>
+      <operations id="30" stage="1" latency="1"/>
+      <operations id="31" stage="1" latency="1"/>
+      <operations id="32" stage="1" latency="1"/>
+      <operations id="34" stage="1" latency="1"/>
+      <operations id="35" stage="1" latency="1"/>
+      <operations id="36" stage="1" latency="1"/>
+      <operations id="37" stage="1" latency="1"/>
+      <operations id="38" stage="1" latency="1"/>
+      <operations id="39" stage="1" latency="1"/>
+      <operations id="41" stage="1" latency="1"/>
+      <operations id="43" stage="1" latency="1"/>
+      <operations id="44" stage="2" latency="2"/>
+      <operations id="47" stage="1" latency="1"/>
+      <operations id="48" stage="2" latency="2"/>
+      <operations id="87" stage="1" latency="1"/>
+    </states>
+    <states id="2">
+      <operations id="44" stage="1" latency="2"/>
+      <operations id="45" stage="1" latency="1"/>
+      <operations id="46" stage="1" latency="1"/>
+      <operations id="48" stage="1" latency="2"/>
+      <operations id="49" stage="1" latency="1"/>
+      <operations id="50" stage="1" latency="1"/>
+    </states>
+    <states id="3">
+      <operations id="51" stage="1" latency="1"/>
+      <operations id="52" stage="2" latency="2"/>
+      <operations id="62" stage="1" latency="1"/>
+      <operations id="63" stage="2" latency="2"/>
+    </states>
+    <states id="4">
+      <operations id="52" stage="1" latency="2"/>
+      <operations id="63" stage="1" latency="2"/>
+    </states>
+    <states id="5">
+      <operations id="53" stage="1" latency="1"/>
+      <operations id="55" stage="1" latency="1"/>
+      <operations id="56" stage="1" latency="1"/>
+      <operations id="64" stage="1" latency="1"/>
+      <operations id="66" stage="1" latency="1"/>
+      <operations id="67" stage="1" latency="1"/>
+    </states>
+    <states id="6">
+      <operations id="54" stage="1" latency="1"/>
+      <operations id="57" stage="1" latency="1"/>
+      <operations id="58" stage="1" latency="1"/>
+      <operations id="65" stage="1" latency="1"/>
+      <operations id="68" stage="1" latency="1"/>
+      <operations id="69" stage="1" latency="1"/>
+    </states>
+    <states id="7">
+      <operations id="59" stage="1" latency="1"/>
+      <operations id="60" stage="1" latency="1"/>
+      <operations id="61" stage="1" latency="1"/>
+      <operations id="70" stage="1" latency="1"/>
+      <operations id="71" stage="1" latency="1"/>
+      <operations id="72" stage="1" latency="1"/>
+      <operations id="73" stage="1" latency="1"/>
+      <operations id="75" stage="1" latency="1"/>
+    </states>
+    <states id="8">
+      <operations id="74" stage="1" latency="1"/>
+      <operations id="76" stage="1" latency="1"/>
+      <operations id="77" stage="1" latency="1"/>
+      <operations id="78" stage="1" latency="1"/>
+      <operations id="79" stage="1" latency="1"/>
+      <operations id="80" stage="1" latency="1"/>
+      <operations id="81" stage="1" latency="1"/>
+      <operations id="83" stage="1" latency="1"/>
+      <operations id="90" stage="1" latency="1"/>
+    </states>
+    <states id="9">
+      <operations id="42" stage="1" latency="1"/>
+      <operations id="82" stage="1" latency="1"/>
+      <operations id="84" stage="1" latency="1"/>
+      <operations id="85" stage="1" latency="1"/>
+      <operations id="86" stage="1" latency="1"/>
+      <operations id="88" stage="1" latency="1"/>
+    </states>
+    <transitions inState="2" outState="3">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="3" outState="4">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="4" outState="5">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="5" outState="6">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="6" outState="7">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="7" outState="8">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="8" outState="9">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="1" outState="2">
+      <condition id="-1"/>
+    </transitions>
+  </fsm>
+  <CFGRegionsRoot>
+    <cfgRegions mId="1" mTag="resblock_forward_Pipeline_VITIS_LOOP_46_1" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1" mMinLatency="5129" mMaxLatency="5129">
+      <subRegions>2</subRegions>
+      <subRegions>3</subRegions>
+      <subRegions>4</subRegions>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="2" mTag="Entry" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1">
+      <basicBlocks>33</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="3" mTag="VITIS_LOOP_46_1" mII="1" mDepth="9" mMinTripCount="5120" mMaxTripCount="5120" mMinLatency="5127" mMaxLatency="5127" mType="1">
+      <basicBlocks>40</basicBlocks>
+      <basicBlocks>89</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="4" mTag="Return" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1">
+      <basicBlocks>91</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+  </CFGRegionsRoot>
+</cdfg:DBCdfg>

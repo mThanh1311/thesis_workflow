@@ -1,0 +1,6 @@
+INFO: [HLS 200-10] Running 'E:/Xilinx/Vitis_HLS/2022.1/bin/unwrapped/win64.o/apcc.exe'
+INFO: [HLS 200-10] For user 'AD' on host 'thanh-truong' (Windows NT_amd64 version 6.2) on Wed Jul 08 04:12:37 +0700 2026
+INFO: [HLS 200-10] In directory 'D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/csim/build'
+INFO: [APCC 202-3] Tmp directory is apcc_db
+INFO: [APCC 202-1] APCC is done.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 6.385 seconds; peak allocated memory: 1.105 MB.

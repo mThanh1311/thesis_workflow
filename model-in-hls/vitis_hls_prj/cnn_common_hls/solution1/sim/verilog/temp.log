@@ -1,0 +1,605 @@
+
+D:\Thesis\workspaces\model-in-hls\vitis_hls_prj\cnn_common_hls\solution1\sim\verilog>set PATH= 
+
+D:\Thesis\workspaces\model-in-hls\vitis_hls_prj\cnn_common_hls\solution1\sim\verilog>call E:/Xilinx/Vivado/2022.1/bin/xelab xil_defaultlib.apatb_cnn_common_stage_hls_top glbl -Oenable_linking_all_libraries  -prj cnn_common_stage_hls.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_0_20 -L floating_point_v7_1_14 --lib "ieee_proposed=./ieee_proposed" -s cnn_common_stage_hls -debug wave 
+Vivado Simulator v2022.1
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: E:/Xilinx/Vivado/2022.1/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_cnn_common_stage_hls_top glbl -Oenable_linking_all_libraries -prj cnn_common_stage_hls.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_20 -L floating_point_v7_1_14 --lib ieee_proposed=./ieee_proposed -s cnn_common_stage_hls -debug wave 
+Multi-threading is on. Using 6 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/ip/xil_defaultlib/cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/ip/xil_defaultlib/cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/ip/xil_defaultlib/cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/AESL_axi_master_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/AESL_axi_slave_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_slave_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_cnn_common_stage_hls_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_control_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_conv1d_ref.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_conv1d_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_conv1d_ref_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_conv1d_ref_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_conv_out_1_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_conv_out_1_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_down_b_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_down_b_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_down_m_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_down_m_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_down_s_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_down_s_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_10_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_10_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_down_w_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_down_w_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_flushManager
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_in_buf_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_in_buf_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mac_muladd_9s_8s_17s_17_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_17s_17_4_1_DSP48_0
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_17s_17_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mac_muladd_9s_8s_17s_18_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_17s_18_4_1_DSP48_1
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_17s_18_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mac_muladd_9s_8s_23s_23_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_23s_23_4_1_DSP48_3
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_8s_23s_23_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mac_muladd_9s_9s_23s_23_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_9s_23s_23_4_1_DSP48_2
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_9s_23s_23_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mac_muladd_9s_9s_24s_24_4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_9s_24s_24_4_1_DSP48_4
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mac_muladd_9s_9s_24s_24_4_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mul_19s_31ns_50_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mul_19s_31ns_50_2_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mul_23s_31ns_54_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mul_23s_31ns_54_2_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mul_24s_31ns_55_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mul_24s_31ns_55_2_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mul_9s_32s_41_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mul_9s_32s_41_2_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_mul_9s_8s_17_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_mul_9s_8s_17_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_quantize_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_quantize_multiplier
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_quantize_multiplier_mask_table_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_quantize_multiplier_mask_table_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_quantize_multiplier_one_half_table_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_quantize_multiplier_one_half_table_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_10_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_10_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_10_12.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_10_12
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_46_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_Pipeline_VITIS_LOOP_46_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_b1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_b1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_b2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_b2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_m1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_m1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_m2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_m2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_s1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_s1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_s2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_s2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_w1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_w1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_w2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_w2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock2_forward_res2_zw1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock2_forward_res2_zw1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_10_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_10_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_10_11.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_10_11
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_46_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_Pipeline_VITIS_LOOP_46_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_b1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_b1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_b2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_b2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_m1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_m1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_m2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_m2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_s1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_s1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_s2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_s2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_w1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_w1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_w2_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_w2_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_resblock_forward_res1_zw1_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_resblock_forward_res1_zw1_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_conv_out_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_conv_out_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_10_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_10_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_b_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_b_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_m_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_m_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_s_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_s_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_w_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_common_stage_hls_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_stem_w_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package floating_point_v7_1_14.floating_point_v7_1_14_viv_comp
+Compiling package ieee.numeric_std
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package axi_utils_v2_0_6.axi_utils_v2_0_6_pkg
+Compiling package floating_point_v7_1_14.floating_point_v7_1_14_consts
+Compiling package ieee.math_real
+Compiling package floating_point_v7_1_14.floating_point_v7_1_14_exp_table...
+Compiling package mult_gen_v12_0_18.mult_gen_v12_0_18_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package floating_point_v7_1_14.floating_point_v7_1_14_pkg
+Compiling package floating_point_v7_1_14.flt_utils
+Compiling package unisim.vcomponents
+Compiling package xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv_comp
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.cnn_common_stage_hls_in_buf_RAM_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mul_9s_8s_1...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mul_19s_31n...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_flow_contro...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_stem_forwar...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_conv1d_ref_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mul_23s_31n...
+Compiling module xil_defaultlib.cnn_common_stage_hls_conv1d_ref
+Compiling module xil_defaultlib.cnn_common_stage_hls_quantize_mu...
+Compiling module xil_defaultlib.cnn_common_stage_hls_quantize_mu...
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=23,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=8,length=0)\]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=4,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(length=0,fast_input=true)...]
+Compiling architecture rtl of entity floating_point_v7_1_14.special_detect [\special_detect(a_fw=24,op_delay...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=2,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=4,length=0,fast_inp...]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_to_flt_conv_exp [\flt_to_flt_conv_exp(r_w=64,r_ew...]
+Compiling architecture synth of entity floating_point_v7_1_14.flt_dec_op [\flt_dec_op(c_xdevicefamily="art...]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_to_flt_conv [\flt_to_flt_conv(c_xdevicefamily...]
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=64,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14_viv [\floating_point_v7_1_14_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14 [\floating_point_v7_1_14(c_xdevic...]
+Compiling module xil_defaultlib.cnn_common_stage_hls_fpext_32ns_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_fpext_32ns_...
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=3,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=11,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_eq [\compare_eq(c_xdevicefamily="art...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=16,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_gt [\compare_gt(c_xdevicefamily="art...]
+Compiling architecture rtl of entity floating_point_v7_1_14.fp_cmp [\fp_cmp(c_xdevicefamily="artix7"...]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14_viv [\floating_point_v7_1_14_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14 [\floating_point_v7_1_14(c_xdevic...]
+Compiling module xil_defaultlib.cnn_common_stage_hls_fcmp_32ns_3...
+Compiling module xil_defaultlib.cnn_common_stage_hls_fcmp_32ns_3...
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=2)\]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=7,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=17,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=25,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [delay_default]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,b_...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,ca...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=19,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,ca...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,a_...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=2,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=19,b_wi...]
+Compiling architecture struct of entity floating_point_v7_1_14.fix_mult_dsp48e1_dbl [\fix_mult_dsp48e1_dbl(mult_usage...]
+Compiling architecture rtl of entity floating_point_v7_1_14.fix_mult [\fix_mult(c_xdevicefamily="artix...]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=11,length=0,fast_in...]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=9,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_14.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_14.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=2,length=4,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(length=4,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=4,length=4,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=11,length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=3,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=14,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_mult_exp [\flt_mult_exp(c_xdevicefamily="a...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=11)\]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=48,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=18,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_14.dsp48e1_wrapper [\dsp48e1_wrapper(b_width=18,c_wi...]
+Compiling architecture struct of entity floating_point_v7_1_14.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=28)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=29)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=54,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture rtl of entity floating_point_v7_1_14.delay [\delay(width=2,length=0,fast_inp...]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_14.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_mult_round [\flt_mult_round(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_14.flt_dec_op_lat [\flt_dec_op_lat(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_14.flt_mult [\flt_mult(c_xdevicefamily="artix...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14_viv [\floating_point_v7_1_14_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_14.floating_point_v7_1_14 [\floating_point_v7_1_14(c_xdevic...]
+Compiling module xil_defaultlib.cnn_common_stage_hls_dmul_64ns_6...
+Compiling module xil_defaultlib.cnn_common_stage_hls_dmul_64ns_6...
+Compiling module xil_defaultlib.cnn_common_stage_hls_quantize_mu...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mul_9s_32s_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock_fo...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_downsample_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mac_muladd_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_conv1d_ref_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_mul_24s_31n...
+Compiling module xil_defaultlib.cnn_common_stage_hls_conv1d_ref_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_resblock2_f...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_cnn_common_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_control_s_a...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi_...
+Compiling module xil_defaultlib.cnn_common_stage_hls_gmem_m_axi(...
+Compiling module xil_defaultlib.cnn_common_stage_hls
+Compiling module xil_defaultlib.AESL_axi_master_gmem
+Compiling module xil_defaultlib.AESL_axi_slave_control
+Compiling module xil_defaultlib.nodf_module_intf
+Compiling module xil_defaultlib.pp_loop_intf(FSM_WIDTH=9)
+Compiling module xil_defaultlib.pp_loop_intf(FSM_WIDTH=7)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=10)
+Compiling module xil_defaultlib.seq_loop_intf(FSM_WIDTH=11)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=3)
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_cnn_common_stage_hls_top
+Compiling module work.glbl
+Built simulation snapshot cnn_common_stage_hls
+
+****** xsim v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/cnn_common_stage_hls/xsim_script.tcl
+# xsim {cnn_common_stage_hls} -view {{cnn_common_stage_hls_dataflow_ana.wcfg}} -tclbatch {cnn_common_stage_hls.tcl} -protoinst {cnn_common_stage_hls.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file cnn_common_stage_hls.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls//AESL_inst_cnn_common_stage_hls_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP3_fu_330_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP5_fu_321_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP7_fu_312_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP9_fu_180_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339/grp_cnn_common_stage_hls_Pipeline_READ_AXI_LOOP_fu_339_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP10_fu_303_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP4_fu_366_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP6_fu_357_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP8_fu_348_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375/grp_cnn_common_stage_hls_Pipeline_WRITE_AXI_LOOP_fu_375_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162/grp_downsample_forward_Pipeline_VITIS_LOOP_10_1_fu_162_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170/grp_downsample_forward_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_170_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_downsample_forward_fu_246/grp_downsample_forward_fu_246_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177/grp_conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_177_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_conv1d_ref_1_fu_62/grp_conv1d_ref_1_fu_62_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_12_fu_139_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock2_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock2_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock2_forward_fu_266/grp_resblock2_forward_fu_266_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181/grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_conv1d_ref_fu_62/grp_conv1d_ref_fu_62_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_103/grp_quantize_multiplier_fu_103_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_quantize_multiplier_fu_93/grp_quantize_multiplier_fu_93_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139/grp_resblock_forward_Pipeline_VITIS_LOOP_10_11_fu_139_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113/grp_resblock_forward_Pipeline_VITIS_LOOP_10_1_fu_113_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119/grp_resblock_forward_Pipeline_VITIS_LOOP_46_1_fu_119_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_resblock_forward_fu_208/grp_resblock_forward_fu_208_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34/grp_stem_forward_Pipeline_VITIS_LOOP_10_1_fu_34_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18/grp_stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2_fu_18_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/grp_stem_forward_fu_189/grp_stem_forward_fu_189_activity
+Time resolution is 1 ps
+open_wave_config cnn_common_stage_hls_dataflow_ana.wcfg
+source cnn_common_stage_hls.tcl
+## log_wave [get_objects -filter {type == in_port || type == out_port || type == inout_port || type == port} /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/*]
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set cinoutgroup [add_wave_group "C InOuts" -into $designtopgroup]
+## set input_r__output_r_group [add_wave_group input_r__output_r(axi_master) -into $cinoutgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $input_r__output_r_group]
+## set wdata_group [add_wave_group "Write Channel" -into $input_r__output_r_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $input_r__output_r_group]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RID -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARID -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWID -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/m_axi_gmem_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set input_r__output_r__stage_id__return_group [add_wave_group input_r__output_r__stage_id__return(axi_slave) -into $cinoutgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/interrupt -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BRESP -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_BVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RRESP -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RDATA -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_RVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_ARADDR -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WSTRB -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WDATA -into $input_r__output_r__stage_id__return_group -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_WVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWREADY -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWVALID -into $input_r__output_r__stage_id__return_group -color #ffff00 -radix hex
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/s_axi_control_AWADDR -into $input_r__output_r__stage_id__return_group -radix hex
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_rst_n -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_cnn_common_stage_hls_top/AESL_inst_cnn_common_stage_hls/ap_clk -into $clockgroup
+## save_wave_config cnn_common_stage_hls.wcfg
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 5 [0.00%] @ "125000"
+// RTL Simulation : 1 / 5 [0.00%] @ "260485000"

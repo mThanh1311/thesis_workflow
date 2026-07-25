@@ -1,0 +1,194 @@
+<stg><name>stem_forward</name>
+
+
+<trans_list>
+
+<trans id="10" from="1" to="2">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+
+<trans id="11" from="2" to="3">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+
+<trans id="12" from="3" to="4">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+</trans_list>
+
+
+
+<state_list>
+
+<state id="1" st_id="1">
+
+<operation id="5" st_id="1" stage="2" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="8" bw="0" op_0_bw="0" op_1_bw="14" op_2_bw="31" op_3_bw="4" op_4_bw="8" op_5_bw="8" op_6_bw="8">
+<![CDATA[
+entry:0 %call_ln0 = call void @stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2, i14 %stem_b, i31 %stem_m, i4 %stem_s, i8 %stem_w, i8 %in_buf, i8 %conv_out
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+</state>
+
+<state id="2" st_id="2">
+
+<operation id="6" st_id="2" stage="1" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="8" bw="0" op_0_bw="0" op_1_bw="14" op_2_bw="31" op_3_bw="4" op_4_bw="8" op_5_bw="8" op_6_bw="8">
+<![CDATA[
+entry:0 %call_ln0 = call void @stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2, i14 %stem_b, i31 %stem_m, i4 %stem_s, i8 %stem_w, i8 %in_buf, i8 %conv_out
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+</state>
+
+<state id="3" st_id="3">
+
+<operation id="7" st_id="3" stage="2" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="9" bw="0" op_0_bw="0" op_1_bw="8" op_2_bw="8" op_3_bw="0" op_4_bw="0">
+<![CDATA[
+entry:1 %call_ln0 = call void @stem_forward_Pipeline_VITIS_LOOP_10_1, i8 %output_r, i8 %conv_out
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+</state>
+
+<state id="4" st_id="4">
+
+<operation id="8" st_id="4" stage="1" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="9" bw="0" op_0_bw="0" op_1_bw="8" op_2_bw="8" op_3_bw="0" op_4_bw="0">
+<![CDATA[
+entry:1 %call_ln0 = call void @stem_forward_Pipeline_VITIS_LOOP_10_1, i8 %output_r, i8 %conv_out
+
+]]></Node>
+<StgValue><ssdm name="call_ln0"/></StgValue>
+</operation>
+
+<operation id="9" st_id="4" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="10" bw="0">
+<![CDATA[
+entry:2 %ret_ln86 = ret
+
+]]></Node>
+<StgValue><ssdm name="ret_ln86"/></StgValue>
+</operation>
+</state>
+</state_list>
+
+
+<ports>
+<port id="13" name="output_r" dir="1" iftype="1">
+<core>RAM</core><StgValue><ssdm name="output_r"/><MemPortTyVec>0 3 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="14" name="stem_b" dir="0" iftype="1">
+<core>ROM</core><StgValue><ssdm name="stem_b"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="15" name="stem_m" dir="0" iftype="1">
+<core>ROM</core><StgValue><ssdm name="stem_m"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="16" name="stem_s" dir="0" iftype="1">
+<core>ROM</core><StgValue><ssdm name="stem_s"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="17" name="stem_w" dir="0" iftype="1">
+<core>ROM</core><StgValue><ssdm name="stem_w"/><MemPortTyVec>1 1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="18" name="in_buf" dir="0" iftype="1">
+<core>RAM</core><StgValue><ssdm name="in_buf"/><MemPortTyVec>1 1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="19" name="conv_out" dir="2" iftype="1">
+<core>RAM</core><StgValue><ssdm name="conv_out"/><MemPortTyVec>2 3 </MemPortTyVec>
+</StgValue>
+</port>
+</ports>
+
+
+<dataflows>
+<dataflow id="21" from="stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2" to="call_ln0" fromId="20" toId="5">
+</dataflow>
+<dataflow id="22" from="stem_b" to="call_ln0" fromId="14" toId="5">
+</dataflow>
+<dataflow id="23" from="stem_m" to="call_ln0" fromId="15" toId="5">
+</dataflow>
+<dataflow id="24" from="stem_s" to="call_ln0" fromId="16" toId="5">
+</dataflow>
+<dataflow id="25" from="stem_w" to="call_ln0" fromId="17" toId="5">
+</dataflow>
+<dataflow id="26" from="in_buf" to="call_ln0" fromId="18" toId="5">
+</dataflow>
+<dataflow id="27" from="conv_out" to="call_ln0" fromId="19" toId="5">
+</dataflow>
+<dataflow id="28" from="stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2" to="call_ln0" fromId="20" toId="6">
+</dataflow>
+<dataflow id="29" from="stem_b" to="call_ln0" fromId="14" toId="6">
+</dataflow>
+<dataflow id="30" from="stem_m" to="call_ln0" fromId="15" toId="6">
+</dataflow>
+<dataflow id="31" from="stem_s" to="call_ln0" fromId="16" toId="6">
+</dataflow>
+<dataflow id="32" from="stem_w" to="call_ln0" fromId="17" toId="6">
+</dataflow>
+<dataflow id="33" from="in_buf" to="call_ln0" fromId="18" toId="6">
+</dataflow>
+<dataflow id="34" from="conv_out" to="call_ln0" fromId="19" toId="6">
+</dataflow>
+<dataflow id="36" from="stem_forward_Pipeline_VITIS_LOOP_10_1" to="call_ln0" fromId="35" toId="7">
+</dataflow>
+<dataflow id="37" from="output_r" to="call_ln0" fromId="13" toId="7">
+</dataflow>
+<dataflow id="38" from="conv_out" to="call_ln0" fromId="19" toId="7">
+</dataflow>
+<dataflow id="39" from="stem_forward_Pipeline_VITIS_LOOP_10_1" to="call_ln0" fromId="35" toId="8">
+</dataflow>
+<dataflow id="40" from="output_r" to="call_ln0" fromId="13" toId="8">
+</dataflow>
+<dataflow id="41" from="conv_out" to="call_ln0" fromId="19" toId="8">
+</dataflow>
+</dataflows>
+
+
+</stg>

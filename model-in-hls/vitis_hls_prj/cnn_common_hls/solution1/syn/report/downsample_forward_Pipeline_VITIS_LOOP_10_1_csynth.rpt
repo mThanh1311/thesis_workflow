@@ -1,0 +1,149 @@
+
+
+================================================================
+== Vitis HLS Report for 'downsample_forward_Pipeline_VITIS_LOOP_10_1'
+================================================================
+* Date:           Wed Jul  8 04:14:50 2026
+
+* Version:        2022.1 (Build 3526262 on Mon Apr 18 15:48:16 MDT 2022)
+* Project:        cnn_common_hls
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a100t-csg324-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  5.773 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline|
+    |   min   |   max   |    min    |    max    |  min |  max |   Type  |
+    +---------+---------+-----------+-----------+------+------+---------+
+    |     5123|     5123|  51.230 us|  51.230 us|  5123|  5123|       no|
+    +---------+---------+-----------+-----------+------+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_10_1  |     5121|     5121|         3|          1|          1|  5120|       yes|
+        +-------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     53|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     36|    -|
+|Register         |        -|    -|      52|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      52|     89|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      270|  240|  126800|  63400|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------+----------+----+---+----+------------+------------+
+    |    Variable Name   | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------+----------+----+---+----+------------+------------+
+    |add_ln10_fu_76_p2   |         +|   0|  0|  20|          13|           1|
+    |icmp_ln10_fu_70_p2  |      icmp|   0|  0|  12|          13|          13|
+    |icmp_ln15_fu_92_p2  |      icmp|   0|  0|  11|           8|           7|
+    |output_r_d0         |    select|   0|  0|   8|           1|           7|
+    |ap_enable_pp0       |       xor|   0|  0|   2|           1|           2|
+    +--------------------+----------+----+---+----+------------+------------+
+    |Total               |          |   0|  0|  53|          36|          30|
+    +--------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i_6     |   9|          2|   13|         26|
+    |i_fu_32                  |   9|          2|   13|         26|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   28|         56|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |i_cast_reg_116                    |  13|   0|   64|         51|
+    |i_cast_reg_116_pp0_iter1_reg      |  13|   0|   64|         51|
+    |i_fu_32                           |  13|   0|   13|          0|
+    |x_reg_126                         |   8|   0|    8|          0|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             |  52|   0|  154|        102|
+    +----------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------+-----+-----+------------+---------------------------------------------+--------------+
+|      RTL Ports      | Dir | Bits|  Protocol  |                Source Object                |    C Type    |
++---------------------+-----+-----+------------+---------------------------------------------+--------------+
+|ap_clk               |   in|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|ap_rst               |   in|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|ap_start             |   in|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|ap_done              |  out|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|ap_idle              |  out|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|ap_ready             |  out|    1|  ap_ctrl_hs|  downsample_forward_Pipeline_VITIS_LOOP_10_1|  return value|
+|output_r_address0    |  out|   13|   ap_memory|                                     output_r|         array|
+|output_r_ce0         |  out|    1|   ap_memory|                                     output_r|         array|
+|output_r_we0         |  out|    1|   ap_memory|                                     output_r|         array|
+|output_r_d0          |  out|    8|   ap_memory|                                     output_r|         array|
+|conv_out_1_address0  |  out|   13|   ap_memory|                                   conv_out_1|         array|
+|conv_out_1_ce0       |  out|    1|   ap_memory|                                   conv_out_1|         array|
+|conv_out_1_q0        |   in|    8|   ap_memory|                                   conv_out_1|         array|
++---------------------+-----+-----+------------+---------------------------------------------+--------------+
+

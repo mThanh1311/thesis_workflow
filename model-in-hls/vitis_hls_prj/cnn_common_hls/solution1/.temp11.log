@@ -1,0 +1,65 @@
+=== HLS Stage-configurable CNN IP Testbench ===
+sample_index = 0
+Loaded path: ../../../../../tb_data/test_inputs_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_stem_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_res1_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_down1_uint8.txt
+Loaded path: ../../../../../tb_data/stage_golden/sample0_res2_uint8.txt
+Loaded path: ../../../../../tb_data/python_cnn_output_after_res2_uint8.txt
+
+--- Run stage 0: STEM ---
+
+[HLS STEM vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 1: RES1 ---
+
+[HLS RES1 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 2: DOWN1 ---
+
+[HLS DOWN1 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 3: RES2 ---
+
+[HLS RES2 vs stage golden]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+--- Run stage 4: FULL regression mode ---
+
+[HLS stage sequence RES2 vs HLS FULL RES2]
+size       = 5120
+max_diff   = 0
+mean_abs   = 0.000000
+mismatches = 0 / 5120
+status     = PASS
+
+[HLS stage sequence RES2 vs Python boundary RES2]
+size       = 5120
+max_diff   = 4
+mean_abs   = 0.145508
+mismatches = 526 / 5120
+max_idx    = 1558, a=74, b=78
+status     = PASS
+
+=== SUMMARY ===
+failed_checks = 0
+HLS_STAGE_TEST_STATUS PASS

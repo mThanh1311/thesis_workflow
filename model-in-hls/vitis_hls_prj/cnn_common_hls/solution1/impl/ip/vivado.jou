@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Wed Jul  8 07:09:43 2026
+# Process ID: 24168
+# Current directory: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/impl/ip
+# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/impl/ip/vivado.log
+# Journal file: D:/Thesis/workspaces/model-in-hls/vitis_hls_prj/cnn_common_hls/solution1/impl/ip\vivado.jou
+# Running On: THANH-TRUONG, OS: Windows, CPU Frequency: 2304 MHz, CPU Physical cores: 4, Host memory: 8384 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

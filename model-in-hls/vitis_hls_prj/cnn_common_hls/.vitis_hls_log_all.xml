@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:59.652+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-885] The II Violation in module 'stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2' (loop 'VITIS_LOOP_49_1_VITIS_LOOP_50_2'): Unable to schedule 'load' operation ('in_buf_load_1', ../common/conv1d_ref.c:64) on array 'in_buf' due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'in_buf'.&#xD;&#xA;Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.1;t=hls+guidance;d=200-885.html" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:19.000+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-885] The II Violation in module 'stem_forward_Pipeline_VITIS_LOOP_49_1_VITIS_LOOP_50_2' (loop 'VITIS_LOOP_49_1_VITIS_LOOP_50_2'): Unable to schedule 'load' operation ('in_buf_load_2', ../common/conv1d_ref.c:64) on array 'in_buf' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'in_buf'.&#xD;&#xA;Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.1;t=hls+guidance;d=200-885.html" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:18.953+0700" type="Warning"/>
+        <logs message="WARNING: [SYN 201-103] Legalizing function name 'conv1d_ref.1' to 'conv1d_ref_1'." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:17.978+0700" type="Warning"/>
+        <logs message="WARNING: [SYN 201-103] Legalizing function name 'conv1d_ref.1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4' to 'conv1d_ref_1_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4'." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:17.835+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'VITIS_LOOP_50_2' (../common/conv1d_ref.c:50:35) in function 'conv1d_ref' the outer loop is not a perfect loop because there is nontrivial logic in the loop latch.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.1;t=hls+guidance;d=200-960.html" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:13.604+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'VITIS_LOOP_50_2' (../common/conv1d_ref.c:50:35) in function 'conv1d_ref.1' the outer loop is not a perfect loop because there is nontrivial logic in the loop latch.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.1;t=hls+guidance;d=200-960.html" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:13.524+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'VITIS_LOOP_50_2' (../common/conv1d_ref.c:50:35) in function 'downsample_forward' the outer loop is not a perfect loop because there is nontrivial logic in the loop latch.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.1;t=hls+guidance;d=200-960.html" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:13.408+0700" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop upper bound from 5120 to 320 for loop 'READ_AXI_LOOP' (../src/cnn_common_stage_hls.cpp:27:9) in function 'cnn_common_stage_hls'." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:10.270+0700" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop lower bound from 320 to 5120 for loop 'READ_AXI_LOOP' (../src/cnn_common_stage_hls.cpp:27:9) in function 'cnn_common_stage_hls'." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:10.245+0700" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-561] Updating loop upper bound from 5120 to 320 for loop 'READ_AXI_LOOP' (../src/cnn_common_stage_hls.cpp:27:9) in function 'cnn_common_stage_hls'." projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:14:10.175+0700" type="Warning"/>
+      </synLog>
+      <simLog>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-11T13:20:25.774+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-11T13:20:21.755+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;&#xD;&#xA;create_ip: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 1401.383 ; gain = 0.000&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-11T13:20:15.731+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:17:02.275+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:16:58.384+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;&#xD;&#xA;create_ip: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1369.137 ; gain = 0.000&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T04:16:54.379+0700" type="Warning"/>
+      </simLog>
+      <mgLog/>
+      <packageLog>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fpext_32ns_64_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T07:10:20.437+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T07:10:16.413+0700" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'cnn_common_stage_hls_dmul_64ns_64ns_64_7_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;&#xD;&#xA;create_ip: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1399.312 ; gain = 0.000&#xD;" projectName="cnn_common_hls" solutionName="solution1" date="2026-07-08T07:10:12.394+0700" type="Warning"/>
+      </packageLog>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

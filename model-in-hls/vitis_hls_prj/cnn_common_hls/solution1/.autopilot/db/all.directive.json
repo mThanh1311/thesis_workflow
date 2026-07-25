@@ -1,0 +1,155 @@
+{"sourceFile": [{
+      "name": "",
+      "directive": [
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "1",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/directives.tcl",
+          "sourceLine": "6",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "2",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "3",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "4",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "5",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "6",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "7",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "8",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "9",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        },
+        {
+          "functionName": "cnn_common_stage_hls",
+          "label": "",
+          "functionLabel": "",
+          "id": "10",
+          "sourceFile": "D:\/Thesis\/workspaces\/model-in-hls\/vitis_hls_prj\/cnn_common_hls\/solution1\/csynth.tcl",
+          "sourceLine": "22",
+          "pragma": {
+            "name": "TOP",
+            "option": [{
+                "name": "name",
+                "value": "cnn_common_stage_hls"
+              }]
+          }
+        }
+      ]
+    }]}

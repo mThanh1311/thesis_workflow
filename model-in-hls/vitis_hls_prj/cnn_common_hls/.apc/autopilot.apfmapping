@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="add_ref.c" path="D:\Thesis\workspaces\model-in-hls\common\add_ref.c"/>
+    <originFiles name="cnn_common_stage_hls.cpp" path="D:\Thesis\workspaces\model-in-hls\src\cnn_common_stage_hls.cpp"/>
+    <originFiles name="conv1d_ref.c" path="D:\Thesis\workspaces\model-in-hls\common\conv1d_ref.c"/>
+    <originFiles name="downsample.c" path="D:\Thesis\workspaces\model-in-hls\layers\downsample.c"/>
+    <originFiles name="quant.c" path="D:\Thesis\workspaces\model-in-hls\common\quant.c"/>
+    <originFiles name="relu_ref.c" path="D:\Thesis\workspaces\model-in-hls\common\relu_ref.c"/>
+    <originFiles name="resblock.c" path="D:\Thesis\workspaces\model-in-hls\layers\resblock.c"/>
+    <originFiles name="resblock2.c" path="D:\Thesis\workspaces\model-in-hls\layers\resblock2.c"/>
+    <originFiles name="stem.c" path="D:\Thesis\workspaces\model-in-hls\layers\stem.c"/>
+  </source>
+  <testbench>
+    <originFiles name="tb_cnn_common_stage_hls.cpp" path="D:\Thesis\workspaces\model-in-hls\tb\tb_cnn_common_stage_hls.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

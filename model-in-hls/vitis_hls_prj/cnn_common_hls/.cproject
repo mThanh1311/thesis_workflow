@@ -1,0 +1,1402 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+    	
+    <storageModule moduleId="org.eclipse.cdt.core.settings">
+        		
+        <cconfiguration id="cdt.managedbuild.config.gnu.exe.debug.2015235913">
+            			
+            <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.exe.debug.2015235913" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+                				
+                <externalSettings/>
+                				
+                <extensions>
+                    					
+                    <extension id="org.eclipse.cdt.core.GNU_ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.PE" point="org.eclipse.cdt.core.BinaryParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    				
+                </extensions>
+                			
+            </storageModule>
+            			
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                				
+                <configuration artifactName="a.exe" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="rm -rf" description="" id="cdt.managedbuild.config.gnu.exe.debug.2015235913" name="Debug" parent="cdt.managedbuild.config.gnu.exe.debug">
+                    					
+                    <folderInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913." name="/" resourcePath="">
+                        						
+                        <toolChain id="cdt.managedbuild.toolchain.gnu.exe.debug.1909550947" name="Linux GCC" superClass="cdt.managedbuild.toolchain.gnu.exe.debug">
+                            							
+                            <targetPlatform binaryParser="org.eclipse.cdt.core.PE;org.eclipse.cdt.core.GNU_ELF" id="cdt.managedbuild.target.gnu.platform.exe.debug.1250492698" name="Debug Platform" superClass="cdt.managedbuild.target.gnu.platform.exe.debug"/>
+                            							
+                            <builder buildPath="${workspace_loc:/cnn_common_hls}/Debug" id="cdt.managedbuild.target.gnu.builder.exe.debug.1165191473" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" superClass="cdt.managedbuild.target.gnu.builder.exe.debug"/>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.archiver.base.1926403794" name="GCC Archiver" superClass="cdt.managedbuild.tool.gnu.archiver.base"/>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug">
+                                								
+                                <option id="gnu.cpp.compiler.exe.debug.option.optimization.level.1367096593" name="Optimization Level" superClass="gnu.cpp.compiler.exe.debug.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+                                								
+                                <option defaultValue="gnu.cpp.compiler.debugging.level.max" id="gnu.cpp.compiler.exe.debug.option.debugging.level.883911724" name="Debug Level" superClass="gnu.cpp.compiler.exe.debug.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.538301867" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                    								
+                                </option>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.preprocessor.def.1522346451" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def" useByScannerDiscovery="false" valueType="definedSymbols">
+                                    									
+                                    <listOptionValue builtIn="false" value="AESL_TB"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="__llvm__"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="__llvm__"/>
+                                    								
+                                </option>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.814290352" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug">
+                                								
+                                <option defaultValue="gnu.c.optimization.level.none" id="gnu.c.compiler.exe.debug.option.optimization.level.1989162006" name="Optimization Level" superClass="gnu.c.compiler.exe.debug.option.optimization.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option defaultValue="gnu.c.debugging.level.max" id="gnu.c.compiler.exe.debug.option.debugging.level.1766060223" name="Debug Level" superClass="gnu.c.compiler.exe.debug.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.947949570" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                    								
+                                </option>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.preprocessor.def.symbols.1252485395" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols" useByScannerDiscovery="false" valueType="definedSymbols">
+                                    									
+                                    <listOptionValue builtIn="false" value="AESL_TB"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="__llvm__"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="__llvm__"/>
+                                    								
+                                </option>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1906989218" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.c.linker.exe.debug.754256568" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.exe.debug">
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.link.option.paths.1624011613" name="Library search path (-L)" superClass="gnu.c.link.option.paths" valueType="libPaths">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/lib"/>
+                                    								
+                                </option>
+                                								
+                                <option id="gnu.c.link.option.libs.590564334" name="Libraries (-l)" superClass="gnu.c.link.option.libs"/>
+                                								
+                                <option id="gnu.c.link.option.ldflags.552530343" name="Linker flags" superClass="gnu.c.link.option.ldflags"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.cpp.linker.exe.debug.1644708400" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.exe.debug">
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.paths.1009764364" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="libPaths">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/lib"/>
+                                    								
+                                </option>
+                                								
+                                <option id="gnu.cpp.link.option.libs.1608365819" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs"/>
+                                								
+                                <option id="gnu.cpp.link.option.flags.780082024" name="Linker flags" superClass="gnu.cpp.link.option.flags"/>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.cpp.linker.input.669473271" superClass="cdt.managedbuild.tool.gnu.cpp.linker.input">
+                                    									
+                                    <additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+                                    									
+                                    <additionalInput kind="additionalinput" paths="$(LIBS)"/>
+                                    								
+                                </inputType>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.assembler.exe.debug.87316545" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.exe.debug">
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.assembler.input.305130256" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+                                							
+                            </tool>
+                            						
+                        </toolChain>
+                        					
+                    </folderInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.1230104589" name="tb_cnn_common_stage_hls.cpp" rcbsApplicability="disable" resourcePath="testbench/tb_cnn_common_stage_hls.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851.826493939">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851.826493939" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851">
+                            							
+                            <option id="gnu.cpp.compiler.option.preprocessor.def.613323760" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.1517509650" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.cpp.compiler.option.other.other.2078842993" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.591847266" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.682484920" name="stem.c" rcbsApplicability="disable" resourcePath="source/stem.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.2108380902">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.2108380902" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.171711508" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1104059629" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.288646596" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.900755252" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.68195340" name="conv1d_ref.c" rcbsApplicability="disable" resourcePath="source/conv1d_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1772236712">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1772236712" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.226038752" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1833266247" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.246196021" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.2117729664" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.571507786" name="resblock.c" rcbsApplicability="disable" resourcePath="source/resblock.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1037498174">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1037498174" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.899964372" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.967396998" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1412189904" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.567172274" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.1950968294" name="cnn_common_stage_hls.cpp" rcbsApplicability="disable" resourcePath="source/cnn_common_stage_hls.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851.1105541183">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851.1105541183" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851">
+                            							
+                            <option id="gnu.cpp.compiler.option.preprocessor.def.472261539" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.1359743852" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.cpp.compiler.option.other.other.438275004" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.783312782" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.208832747" name="quant.c" rcbsApplicability="disable" resourcePath="source/quant.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.924983380">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.924983380" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1876726309" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.383681416" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.229084234" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1440881013" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.51501413" name="resblock2.c" rcbsApplicability="disable" resourcePath="source/resblock2.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1320290505">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1320290505" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.521118697" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1547609407" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.91909562" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1348474347" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.1293699992" name="relu_ref.c" rcbsApplicability="disable" resourcePath="source/relu_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.587465365">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.587465365" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.57251712" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.623012471" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.453160936" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1359942154" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.1594463526" name="downsample.c" rcbsApplicability="disable" resourcePath="source/downsample.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1429754908">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1429754908" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.917926740" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1988728146" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1967557531" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1391989945" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.debug.2015235913.955056674" name="add_ref.c" rcbsApplicability="disable" resourcePath="source/add_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1893228991">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179.1893228991" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1355612531" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.584139056" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1562534165" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.854808949" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <sourceEntries>
+                        						
+                        <entry excluding=".apc|.reference|.settings|solution1|*.c*|*.C*" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+                        					
+                    </sourceEntries>
+                    				
+                </configuration>
+                			
+            </storageModule>
+            			
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+            		
+        </cconfiguration>
+        		
+        <cconfiguration id="cdt.managedbuild.config.gnu.exe.release.206695299">
+            			
+            <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="cdt.managedbuild.config.gnu.exe.release.206695299" moduleId="org.eclipse.cdt.core.settings" name="Release">
+                				
+                <externalSettings/>
+                				
+                <extensions>
+                    					
+                    <extension id="org.eclipse.cdt.core.GNU_ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.PE" point="org.eclipse.cdt.core.BinaryParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+                    					
+                    <extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+                    				
+                </extensions>
+                			
+            </storageModule>
+            			
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                				
+                <configuration artifactName="a.exe" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release" cleanCommand="rm -rf" description="" id="cdt.managedbuild.config.gnu.exe.release.206695299" name="Release" parent="cdt.managedbuild.config.gnu.exe.release">
+                    					
+                    <folderInfo id="cdt.managedbuild.config.gnu.exe.release.206695299." name="/" resourcePath="">
+                        						
+                        <toolChain id="cdt.managedbuild.toolchain.gnu.exe.release.1422512524" name="Linux GCC" superClass="cdt.managedbuild.toolchain.gnu.exe.release">
+                            							
+                            <targetPlatform binaryParser="org.eclipse.cdt.core.PE;org.eclipse.cdt.core.GNU_ELF" id="cdt.managedbuild.target.gnu.platform.exe.release.1444401233" name="Debug Platform" superClass="cdt.managedbuild.target.gnu.platform.exe.release"/>
+                            							
+                            <builder buildPath="${workspace_loc:/cnn_common_hls}/Release" id="cdt.managedbuild.target.gnu.builder.exe.release.525331126" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" superClass="cdt.managedbuild.target.gnu.builder.exe.release"/>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.archiver.base.1837603864" name="GCC Archiver" superClass="cdt.managedbuild.tool.gnu.archiver.base"/>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release">
+                                								
+                                <option id="gnu.cpp.compiler.exe.release.option.optimization.level.1937457670" name="Optimization Level" superClass="gnu.cpp.compiler.exe.release.option.optimization.level" useByScannerDiscovery="false" value="gnu.cpp.compiler.optimization.level.most" valueType="enumerated"/>
+                                								
+                                <option defaultValue="gnu.cpp.compiler.debugging.level.none" id="gnu.cpp.compiler.exe.release.option.debugging.level.115293626" name="Debug Level" superClass="gnu.cpp.compiler.exe.release.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.1866679442" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                    								
+                                </option>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1045978578" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release">
+                                								
+                                <option defaultValue="gnu.c.optimization.level.most" id="gnu.c.compiler.exe.release.option.optimization.level.639203876" name="Optimization Level" superClass="gnu.c.compiler.exe.release.option.optimization.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option defaultValue="gnu.c.debugging.level.none" id="gnu.c.compiler.exe.release.option.debugging.level.1103772214" name="Debug Level" superClass="gnu.c.compiler.exe.release.option.debugging.level" useByScannerDiscovery="false" valueType="enumerated"/>
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.171494227" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" useByScannerDiscovery="false" valueType="includePath">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                    									
+                                    <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                    								
+                                </option>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1643255028" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.c.linker.exe.release.636346460" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.exe.release">
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.link.option.paths.1744108264" name="Library search path (-L)" superClass="gnu.c.link.option.paths" valueType="libPaths">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/lib"/>
+                                    								
+                                </option>
+                                								
+                                <option id="gnu.c.link.option.libs.283650254" name="Libraries (-l)" superClass="gnu.c.link.option.libs"/>
+                                								
+                                <option id="gnu.c.link.option.ldflags.1384889651" name="Linker flags" superClass="gnu.c.link.option.ldflags"/>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.cpp.linker.exe.release.727207963" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.exe.release">
+                                								
+                                <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.link.option.paths.1778101057" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="libPaths">
+                                    									
+                                    <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/lib"/>
+                                    								
+                                </option>
+                                								
+                                <option id="gnu.cpp.link.option.libs.546071865" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs"/>
+                                								
+                                <option id="gnu.cpp.link.option.flags.1390150993" name="Linker flags" superClass="gnu.cpp.link.option.flags"/>
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.cpp.linker.input.1272846451" superClass="cdt.managedbuild.tool.gnu.cpp.linker.input">
+                                    									
+                                    <additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+                                    									
+                                    <additionalInput kind="additionalinput" paths="$(LIBS)"/>
+                                    								
+                                </inputType>
+                                							
+                            </tool>
+                            							
+                            <tool id="cdt.managedbuild.tool.gnu.assembler.exe.release.1972732924" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.exe.release">
+                                								
+                                <inputType id="cdt.managedbuild.tool.gnu.assembler.input.861748117" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
+                                							
+                            </tool>
+                            						
+                        </toolChain>
+                        					
+                    </folderInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.1961575311" name="tb_cnn_common_stage_hls.cpp" rcbsApplicability="disable" resourcePath="testbench/tb_cnn_common_stage_hls.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468.1482302867">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468.1482302867" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468">
+                            							
+                            <option id="gnu.cpp.compiler.option.preprocessor.def.1964716765" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.631314999" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.cpp.compiler.option.other.other.1510968871" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.1818310910" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.551971815" name="stem.c" rcbsApplicability="disable" resourcePath="source/stem.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.614980214">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.614980214" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.905628673" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1887098426" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1506929722" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1972117968" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.21181523" name="conv1d_ref.c" rcbsApplicability="disable" resourcePath="source/conv1d_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.30667924">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.30667924" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1848240194" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1294122606" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.794025025" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.337142495" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.361157758" name="resblock.c" rcbsApplicability="disable" resourcePath="source/resblock.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.365366747">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.365366747" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1080288785" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.582249552" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.144494469" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1135975657" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.1367097931" name="cnn_common_stage_hls.cpp" rcbsApplicability="disable" resourcePath="source/cnn_common_stage_hls.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468.1836623184">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468.1836623184" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468">
+                            							
+                            <option id="gnu.cpp.compiler.option.preprocessor.def.968295228" name="Defined symbols (-D)" superClass="gnu.cpp.compiler.option.preprocessor.def"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.cpp.compiler.option.include.paths.111576097" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.cpp.compiler.option.other.other.259853616" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.cpp.compiler.input.578163904" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.1818693843" name="quant.c" rcbsApplicability="disable" resourcePath="source/quant.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.1130923946">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.1130923946" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.69455139" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1962708300" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1225424301" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1719813273" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.46396606" name="resblock2.c" rcbsApplicability="disable" resourcePath="source/resblock2.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.127495943">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.127495943" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1238986308" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.188097542" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.1600535362" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1222580962" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.968740913" name="relu_ref.c" rcbsApplicability="disable" resourcePath="source/relu_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.310483240">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.310483240" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.17961199" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1330397025" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.804641810" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.144049426" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.1932036393" name="downsample.c" rcbsApplicability="disable" resourcePath="source/downsample.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.845338555">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.845338555" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.1414695228" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.725337545" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.455966365" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1457383109" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <fileInfo id="cdt.managedbuild.config.gnu.exe.release.206695299.1725080946" name="add_ref.c" rcbsApplicability="disable" resourcePath="source/add_ref.c" toolsToInvoke="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.1042171885">
+                        						
+                        <tool id="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231.1042171885" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231">
+                            							
+                            <option id="gnu.c.compiler.option.preprocessor.def.symbols.107307244" name="Defined symbols (-D)" superClass="gnu.c.compiler.option.preprocessor.def.symbols"/>
+                            							
+                            <option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="gnu.c.compiler.option.include.paths.1082800708" name="Include paths (-I)" superClass="gnu.c.compiler.option.include.paths" valueType="includePath">
+                                								
+                                <listOptionValue builtIn="false" value="../../../include"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../src"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../common"/>
+                                								
+                                <listOptionValue builtIn="false" value="../../../tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/etc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/layers"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/tb"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/vitis_hls_prj"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/auto_cc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/win64/tools/systemc/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="E:/Xilinx/Vitis_HLS/2022.1/include/ap_sysc"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/src"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/include"/>
+                                								
+                                <listOptionValue builtIn="false" value="D:/Thesis/workspaces/model-in-hls/common"/>
+                                							
+                            </option>
+                            							
+                            <option id="gnu.c.compiler.option.misc.other.2055975129" name="Other flags" superClass="gnu.c.compiler.option.misc.other" value="-Wno-unknown-pragmas -c -fmessage-length=0" valueType="string"/>
+                            							
+                            <inputType id="cdt.managedbuild.tool.gnu.c.compiler.input.1785162670" superClass="cdt.managedbuild.tool.gnu.c.compiler.input"/>
+                            						
+                        </tool>
+                        					
+                    </fileInfo>
+                    					
+                    <sourceEntries>
+                        						
+                        <entry excluding=".apc|.reference|.settings|solution1|*.c*|*.C*" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+                        					
+                    </sourceEntries>
+                    				
+                </configuration>
+                			
+            </storageModule>
+            			
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+            		
+        </cconfiguration>
+        	
+    </storageModule>
+    	
+    <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        		
+        <project id="cnn_common_hls.cdt.managedbuild.target.gnu.exe.1951116140" name="Executable" projectType="cdt.managedbuild.target.gnu.exe"/>
+        	
+    </storageModule>
+    	
+    <storageModule moduleId="scannerConfiguration">
+        		
+        <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+        		
+        <scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.exe.release.206695299;cdt.managedbuild.config.gnu.exe.release.206695299.;cdt.managedbuild.tool.gnu.cpp.compiler.exe.release.1812947468;cdt.managedbuild.tool.gnu.cpp.compiler.input.1045978578">
+            			
+            <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+            		
+        </scannerConfigBuildInfo>
+        		
+        <scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.exe.debug.2015235913;cdt.managedbuild.config.gnu.exe.debug.2015235913.;cdt.managedbuild.tool.gnu.cpp.compiler.exe.debug.1643513851;cdt.managedbuild.tool.gnu.cpp.compiler.input.814290352">
+            			
+            <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+            		
+        </scannerConfigBuildInfo>
+        		
+        <scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.exe.release.206695299;cdt.managedbuild.config.gnu.exe.release.206695299.;cdt.managedbuild.tool.gnu.c.compiler.exe.release.1453502231;cdt.managedbuild.tool.gnu.c.compiler.input.1643255028">
+            			
+            <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+            		
+        </scannerConfigBuildInfo>
+        		
+        <scannerConfigBuildInfo instanceId="cdt.managedbuild.config.gnu.exe.debug.2015235913;cdt.managedbuild.config.gnu.exe.debug.2015235913.;cdt.managedbuild.tool.gnu.c.compiler.exe.debug.928101179;cdt.managedbuild.tool.gnu.c.compiler.input.1906989218">
+            			
+            <autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+            		
+        </scannerConfigBuildInfo>
+        	
+    </storageModule>
+    	
+    <storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+    
+</cproject>

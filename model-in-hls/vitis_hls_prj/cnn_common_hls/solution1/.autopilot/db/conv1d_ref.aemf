@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1783458886486">
+  <ports id="1" name="input_r" type="PortType" coreName="RAM" coreId="842347359" bitwidth="8" iftype="IfTypeRegister" arraysize="5120">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="2" name="weight" type="PortType" coreName="ROM" coreId="842412597" bitwidth="8" iftype="IfTypeRegister" arraysize="3072">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="3" name="bias" type="PortType" coreName="ROM" coreId="942759732" bitwidth="11" iftype="IfTypeRegister" arraysize="32">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="4" name="output_r" type="PortType" coreName="RAM" coreId="892559160" bitwidth="8" direction="DirOut" iftype="IfTypeRegister" arraysize="5120">
+    <dataInputObjs>getelementptr</dataInputObjs>
+  </ports>
+  <ports id="5" name="multiplier" type="PortType" coreName="ROM" coreId="909260083" bitwidth="31" iftype="IfTypeRegister" arraysize="32">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="6" name="shift" type="PortType" coreName="ROM" coreId="842412597" bitwidth="4" iftype="IfTypeRegister" arraysize="32">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="7" name="Zx_offset" type="PortType" coreId="842412597" bitwidth="7">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="8" name="Zw" type="PortType" coreName="ROM" coreId="842347359" bitwidth="1" iftype="IfTypeRegister" arraysize="32">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="9" name="Zy_offset" type="PortType" coreId="842347359" bitwidth="7">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <edges id="104" source_obj="//@ports.8" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="106" source_obj="//@ports.6" sink_obj="//@blocks.0/@node_objs.4"/>
+  <edges id="109" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.6"/>
+  <edges id="110" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.7"/>
+  <edges id="113" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.0/@node_objs.8"/>
+  <edges id="116" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.0/@node_objs.9"/>
+  <edges id="119" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.10"/>
+  <edges id="120" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.0/@node_objs.11"/>
+  <edges id="121" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="122" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="125" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="128" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="129" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="130" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="131" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="132" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="133" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="136" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.3"/>
+  <edges id="138" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.3"/>
+  <edges id="139" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.4"/>
+  <edges id="142" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.5"/>
+  <edges id="143" source_obj="//@blocks.2/@node_objs.4" sink_obj="//@blocks.2/@node_objs.5"/>
+  <edges id="144" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.5"/>
+  <edges id="145" source_obj="//@blocks.2/@node_objs.5" sink_obj="//@blocks.2/@node_objs.6"/>
+  <edges id="148" source_obj="//@blocks.2/@node_objs.6" sink_obj="//@blocks.2/@node_objs.7"/>
+  <edges id="151" source_obj="//@blocks.2/@node_objs.7" sink_obj="//@blocks.2/@node_objs.8"/>
+  <edges id="154" source_obj="//@blocks.2/@node_objs.6" sink_obj="//@blocks.2/@node_objs.9"/>
+  <edges id="157" source_obj="//@blocks.2/@node_objs.9" sink_obj="//@blocks.2/@node_objs.10"/>
+  <edges id="158" source_obj="//@blocks.2/@node_objs.4" sink_obj="//@blocks.2/@node_objs.11"/>
+  <edges id="159" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.12"/>
+  <edges id="160" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.13"/>
+  <edges id="161" source_obj="//@blocks.2/@node_objs.11" sink_obj="//@blocks.2/@node_objs.13"/>
+  <edges id="162" source_obj="//@blocks.2/@node_objs.12" sink_obj="//@blocks.2/@node_objs.13"/>
+  <edges id="163" source_obj="//@blocks.2/@node_objs.13" sink_obj="//@blocks.2/@node_objs.14"/>
+  <edges id="164" source_obj="//@ports.2" sink_obj="//@blocks.2/@node_objs.15"/>
+  <edges id="167" source_obj="//@blocks.2/@node_objs.14" sink_obj="//@blocks.2/@node_objs.15"/>
+  <edges id="168" source_obj="//@blocks.2/@node_objs.15" sink_obj="//@blocks.2/@node_objs.16"/>
+  <edges id="169" source_obj="//@ports.4" sink_obj="//@blocks.2/@node_objs.17"/>
+  <edges id="171" source_obj="//@blocks.2/@node_objs.14" sink_obj="//@blocks.2/@node_objs.17"/>
+  <edges id="172" source_obj="//@blocks.2/@node_objs.17" sink_obj="//@blocks.2/@node_objs.18"/>
+  <edges id="173" source_obj="//@blocks.2/@node_objs.18" sink_obj="//@blocks.2/@node_objs.19"/>
+  <edges id="174" source_obj="//@ports.5" sink_obj="//@blocks.2/@node_objs.20"/>
+  <edges id="176" source_obj="//@blocks.2/@node_objs.14" sink_obj="//@blocks.2/@node_objs.20"/>
+  <edges id="177" source_obj="//@blocks.2/@node_objs.20" sink_obj="//@blocks.2/@node_objs.21"/>
+  <edges id="178" source_obj="//@blocks.2/@node_objs.21" sink_obj="//@blocks.2/@node_objs.22"/>
+  <edges id="179" source_obj="//@blocks.2/@node_objs.22" sink_obj="//@blocks.2/@node_objs.23"/>
+  <edges id="182" source_obj="//@blocks.2/@node_objs.23" sink_obj="//@blocks.2/@node_objs.24"/>
+  <edges id="185" source_obj="//@blocks.2/@node_objs.24" sink_obj="//@blocks.2/@node_objs.25"/>
+  <edges id="186" source_obj="//@blocks.2/@node_objs.25" sink_obj="//@blocks.2/@node_objs.26"/>
+  <edges id="187" source_obj="//@blocks.2/@node_objs.22" sink_obj="//@blocks.2/@node_objs.27"/>
+  <edges id="190" source_obj="//@blocks.2/@node_objs.27" sink_obj="//@blocks.2/@node_objs.28"/>
+  <edges id="191" source_obj="//@ports.7" sink_obj="//@blocks.2/@node_objs.29"/>
+  <edges id="193" source_obj="//@blocks.2/@node_objs.14" sink_obj="//@blocks.2/@node_objs.29"/>
+  <edges id="194" source_obj="//@blocks.2/@node_objs.29" sink_obj="//@blocks.2/@node_objs.30"/>
+  <edges id="195" source_obj="//@blocks.2/@node_objs.3" sink_obj="//@blocks.2/@node_objs.31"/>
+  <edges id="198" source_obj="//@blocks.2/@node_objs.16" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="199" source_obj="//@blocks.2/@node_objs.7" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="200" source_obj="//@blocks.2/@node_objs.3" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="201" source_obj="//@ports.0" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="202" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="203" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="204" source_obj="//@ports.1" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="205" source_obj="//@blocks.2/@node_objs.30" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="206" source_obj="//@blocks.0/@node_objs.5" sink_obj="//@blocks.2/@node_objs.32"/>
+  <edges id="207" source_obj="//@blocks.0/@node_objs.5" sink_obj="//@blocks.2/@node_objs.33"/>
+  <edges id="208" source_obj="//@blocks.2/@node_objs.33" sink_obj="//@blocks.2/@node_objs.34"/>
+  <edges id="209" source_obj="//@blocks.2/@node_objs.34" sink_obj="//@blocks.2/@node_objs.35"/>
+  <edges id="210" source_obj="//@blocks.2/@node_objs.19" sink_obj="//@blocks.2/@node_objs.35"/>
+  <edges id="211" source_obj="//@blocks.2/@node_objs.35" sink_obj="//@blocks.2/@node_objs.36"/>
+  <edges id="214" source_obj="//@blocks.2/@node_objs.35" sink_obj="//@blocks.2/@node_objs.37"/>
+  <edges id="217" source_obj="//@blocks.2/@node_objs.36" sink_obj="//@blocks.2/@node_objs.38"/>
+  <edges id="218" source_obj="//@blocks.2/@node_objs.26" sink_obj="//@blocks.2/@node_objs.38"/>
+  <edges id="219" source_obj="//@blocks.2/@node_objs.36" sink_obj="//@blocks.2/@node_objs.39"/>
+  <edges id="220" source_obj="//@blocks.2/@node_objs.26" sink_obj="//@blocks.2/@node_objs.39"/>
+  <edges id="221" source_obj="//@blocks.2/@node_objs.37" sink_obj="//@blocks.2/@node_objs.40"/>
+  <edges id="222" source_obj="//@blocks.2/@node_objs.39" sink_obj="//@blocks.2/@node_objs.40"/>
+  <edges id="223" source_obj="//@blocks.2/@node_objs.38" sink_obj="//@blocks.2/@node_objs.40"/>
+  <edges id="224" source_obj="//@blocks.2/@node_objs.40" sink_obj="//@blocks.2/@node_objs.41"/>
+  <edges id="225" source_obj="//@blocks.2/@node_objs.41" sink_obj="//@blocks.2/@node_objs.42"/>
+  <edges id="226" source_obj="//@blocks.2/@node_objs.28" sink_obj="//@blocks.2/@node_objs.42"/>
+  <edges id="227" source_obj="//@blocks.2/@node_objs.42" sink_obj="//@blocks.2/@node_objs.43"/>
+  <edges id="228" source_obj="//@blocks.2/@node_objs.42" sink_obj="//@blocks.2/@node_objs.44"/>
+  <edges id="229" source_obj="//@blocks.2/@node_objs.43" sink_obj="//@blocks.2/@node_objs.45"/>
+  <edges id="230" source_obj="//@blocks.0/@node_objs.6" sink_obj="//@blocks.2/@node_objs.45"/>
+  <edges id="231" source_obj="//@blocks.2/@node_objs.44" sink_obj="//@blocks.2/@node_objs.46"/>
+  <edges id="232" source_obj="//@blocks.0/@node_objs.7" sink_obj="//@blocks.2/@node_objs.46"/>
+  <edges id="235" source_obj="//@blocks.2/@node_objs.45" sink_obj="//@blocks.2/@node_objs.47"/>
+  <edges id="238" source_obj="//@blocks.2/@node_objs.47" sink_obj="//@blocks.2/@node_objs.48"/>
+  <edges id="241" source_obj="//@blocks.2/@node_objs.46" sink_obj="//@blocks.2/@node_objs.48"/>
+  <edges id="244" source_obj="//@blocks.2/@node_objs.48" sink_obj="//@blocks.2/@node_objs.49"/>
+  <edges id="249" source_obj="//@blocks.2/@node_objs.49" sink_obj="//@blocks.2/@node_objs.50"/>
+  <edges id="252" source_obj="//@blocks.2/@node_objs.48" sink_obj="//@blocks.2/@node_objs.51"/>
+  <edges id="253" source_obj="//@blocks.2/@node_objs.50" sink_obj="//@blocks.2/@node_objs.52"/>
+  <edges id="256" source_obj="//@blocks.2/@node_objs.51" sink_obj="//@blocks.2/@node_objs.52"/>
+  <edges id="257" source_obj="//@blocks.2/@node_objs.8" sink_obj="//@blocks.2/@node_objs.53"/>
+  <edges id="258" source_obj="//@blocks.2/@node_objs.31" sink_obj="//@blocks.2/@node_objs.53"/>
+  <edges id="259" source_obj="//@blocks.2/@node_objs.53" sink_obj="//@blocks.2/@node_objs.54"/>
+  <edges id="260" source_obj="//@blocks.2/@node_objs.54" sink_obj="//@blocks.2/@node_objs.55"/>
+  <edges id="261" source_obj="//@blocks.2/@node_objs.10" sink_obj="//@blocks.2/@node_objs.55"/>
+  <edges id="262" source_obj="//@blocks.2/@node_objs.55" sink_obj="//@blocks.2/@node_objs.56"/>
+  <edges id="263" source_obj="//@blocks.2/@node_objs.57" sink_obj="//@ports.3"/>
+  <edges id="265" source_obj="//@blocks.2/@node_objs.56" sink_obj="//@blocks.2/@node_objs.57"/>
+  <edges id="266" source_obj="//@blocks.2/@node_objs.52" sink_obj="//@blocks.2/@node_objs.58"/>
+  <edges id="267" source_obj="//@blocks.2/@node_objs.57" sink_obj="//@blocks.2/@node_objs.58"/>
+  <edges id="268" source_obj="//@blocks.2/@node_objs.3" sink_obj="//@blocks.2/@node_objs.59"/>
+  <edges id="271" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.2/@node_objs.60"/>
+  <edges id="272" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.2/@node_objs.60"/>
+  <edges id="273" source_obj="//@blocks.2/@node_objs.5" sink_obj="//@blocks.2/@node_objs.61"/>
+  <edges id="274" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.2/@node_objs.61"/>
+  <edges id="275" source_obj="//@blocks.2/@node_objs.59" sink_obj="//@blocks.2/@node_objs.62"/>
+  <edges id="276" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.2/@node_objs.62"/>
+  <edges id="277" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.2/@node_objs.63"/>
+  <edges id="291" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.1"/>
+  <edges id="292" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.3"/>
+  <edges id="293" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.2"/>
+  <edges id="294" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.1" is_back_edge="1"/>
+  <edges id="295" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.32" sink_obj="//@blocks.2/@node_objs.33"/>
+  <edges id="296" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@blocks.2/@node_objs.61"/>
+  <edges id="297" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.62"/>
+  <edges id="298" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.8" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="299" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.8" sink_obj="//@blocks.2/@node_objs.60"/>
+  <edges id="300" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.9" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="301" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.9" sink_obj="//@blocks.2/@node_objs.61"/>
+  <edges id="302" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.10" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="303" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.10" sink_obj="//@blocks.2/@node_objs.62"/>
+  <edges id="304" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.2/@node_objs.60"/>
+  <blocks id="22" name="entry" type="BlockType">
+    <controlOutputObjs>VITIS_LOOP_54_3</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="10" name="ol" originalName="ol" coreId="1852793632" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="11" name="oc" originalName="oc" coreId="1852793632" bitwidth="6" opcode="alloca" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="12" name="indvar_flatten16" coreId="1852793632" bitwidth="13" opcode="alloca" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="13" name="Zy_offset_read" coreId="926562609" bitwidth="7" opcode="read" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
+      <dataInputObjs>Zy_offset</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="14" name="Zx_offset_read" coreId="1852793632" bitwidth="7" opcode="read" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+      <dataInputObjs>Zx_offset</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="15" name="acc_3_loc" coreId="1852793632" bitwidth="23" opcode="alloca" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="16" name="Zy_offset_cast" rtlName="Zy_offset_cast_fu_198_p1" coreId="1852793632" bitwidth="32" opcode="zext" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="17" name="zext_ln91" lineNumber="91" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln91_fu_202_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="31" opcode="zext" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="91" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="18" name="indvar_flatten16_write_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" opcode="store" m_display="0" m_delay="1.61" m_topoIndex="9" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="19" name="oc_write_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="864154429" contextFuncName="conv1d_ref" opcode="store" m_display="0" m_delay="1.61" m_topoIndex="10" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="20" name="ol_write_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" opcode="store" m_display="0" m_delay="1.61" m_topoIndex="11" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="21" name="br_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" opcode="br" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <controlInputObjs>VITIS_LOOP_54_3</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../common/conv1d_ref.c">
+      <validLinenumbers>91</validLinenumbers>
+      <validLinenumbers>49</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="27" name="VITIS_LOOP_54_3" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlInputObjs>for.inc60.loopexit</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>for.end62.loopexit</controlOutputObjs>
+    <controlOutputObjs>for.inc60.loopexit</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="23" name="indvar_flatten16_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="13" opcode="load" nodeLabel="1.0" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>icmp</dataOutputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="24" name="icmp_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="icmp_ln49_fu_224_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="conv1d_ref" bitwidth="1" opcode="icmp" nodeLabel="1.0" m_display="0" m_delay="2.04" m_topoIndex="14" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>br</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="25" name="add_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln49_fu_230_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="13" opcode="add" nodeLabel="1.0" m_display="0" m_delay="2.13" m_topoIndex="15" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="26" name="br_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" opcode="br" nodeLabel="1.0" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <controlInputObjs>for.inc60.loopexit</controlInputObjs>
+      <controlInputObjs>for.end62.loopexit</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../common/conv1d_ref.c">
+      <validLinenumbers>49</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="95" name="for.inc60.loopexit" type="BlockType">
+    <controlInputObjs>VITIS_LOOP_54_3</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>VITIS_LOOP_54_3</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="28" name="ol_load" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="8" opcode="load" nodeLabel="1.0" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>icmp</dataOutputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="29" name="oc_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="6" opcode="load" nodeLabel="1.0" m_display="0" m_topoIndex="18" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="32" name="icmp_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="icmp_ln50_fu_242_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="conv1d_ref" bitwidth="1" opcode="icmp" nodeLabel="1.0" m_display="0" m_delay="1.47" m_topoIndex="19" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="33" name="select_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="select_ln49_fu_248_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="conv1d_ref" bitwidth="8" opcode="select" nodeLabel="1.0" m_display="0" m_delay="1.04" m_topoIndex="20" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="34" name="add_ln49_16" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln49_16_fu_256_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="6" opcode="add" nodeLabel="1.0" m_display="0" m_delay="1.94" m_topoIndex="21" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="35" name="select_ln49_10" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="select_ln49_10_fu_262_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="conv1d_ref" bitwidth="6" opcode="select" nodeLabel="1.0" m_display="0" m_delay="0.66" m_topoIndex="22" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataInputObjs>add</dataInputObjs>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="36" name="trunc_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="trunc_ln49_fu_270_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="5" opcode="trunc" nodeLabel="1.0" m_display="0" m_topoIndex="23" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>bitconcatenate</dataOutputObjs>
+      <dataOutputObjs>bitconcatenate</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="37" name="p_mid" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="p_mid_fu_319_p3" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="10" opcode="bitconcatenate" nodeLabel="2.0" m_display="0" m_topoIndex="41" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="38" name="zext_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_fu_327_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="11" opcode="zext" nodeLabel="2.0" m_display="0" m_topoIndex="42" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>bitconcatenate</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="39" name="p_shl1_cast_mid2_v" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="p_shl1_cast_mid2_v_fu_331_p3" coreId="0" contextFuncName="conv1d_ref" bitwidth="12" opcode="bitconcatenate" nodeLabel="2.0" m_display="0" m_topoIndex="43" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="40" name="zext_ln49_27" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_27_fu_338_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="13" opcode="zext" nodeLabel="2.0" m_display="0" m_topoIndex="44" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>bitconcatenate</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="41" name="trunc_ln49_6" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="trunc_ln49_6_fu_274_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="5" opcode="trunc" nodeLabel="1.0" m_display="0" m_topoIndex="24" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="42" name="trunc_ln49_7" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="trunc_ln49_7_fu_278_p1" coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="5" opcode="trunc" nodeLabel="1.0" m_display="0" m_topoIndex="25" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="43" name="select_ln49_11" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="select_ln49_11_fu_282_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="conv1d_ref" bitwidth="5" opcode="select" nodeLabel="1.0" m_display="0" m_delay="1.21" m_topoIndex="26" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="44" name="zext_ln49_28" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_28_fu_290_p1" coreId="864166194" contextFuncName="conv1d_ref" bitwidth="64" opcode="zext" nodeLabel="1.0" m_display="0" m_topoIndex="27" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>getelementptr</dataOutputObjs>
+      <dataOutputObjs>getelementptr</dataOutputObjs>
+      <dataOutputObjs>getelementptr</dataOutputObjs>
+      <dataOutputObjs>getelementptr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="45" name="bias_addr" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="864135238" contextFuncName="conv1d_ref" bitwidth="5" opcode="getelementptr" nodeLabel="1.0" m_display="0" m_topoIndex="28" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>bias</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="46" name="bias_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreName="ROM" implIndex="auto" control="no" opType="rom" coreId="95" contextFuncName="conv1d_ref" bitwidth="11" opcode="load" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="2.15" m_topoIndex="29" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="47" name="multiplier_addr" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1852793632" contextFuncName="conv1d_ref" bitwidth="5" opcode="getelementptr" nodeLabel="1.0" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>multiplier</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="48" name="multiplier_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreName="ROM" implIndex="auto" control="no" opType="rom" coreId="95" contextFuncName="conv1d_ref" bitwidth="31" opcode="load" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="2.15" m_topoIndex="31" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="49" name="multiplier_load_cast" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="grp_fu_371_p10" coreId="1551066476" contextFuncName="conv1d_ref" bitwidth="54" opcode="zext" nodeLabel="4.0" m_display="0" m_topoIndex="50" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>mul</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="50" name="shift_addr" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1701326693" contextFuncName="conv1d_ref" bitwidth="5" opcode="getelementptr" nodeLabel="1.0" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>shift</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="51" name="shift_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreName="ROM" implIndex="auto" control="no" opType="rom" coreId="95" contextFuncName="conv1d_ref" bitwidth="4" opcode="load" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="2.15" m_topoIndex="33" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="52" name="zext_ln49_29" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_29_fu_377_p1" coreId="1853190002" contextFuncName="conv1d_ref" bitwidth="6" opcode="zext" nodeLabel="5.0" m_display="0" m_topoIndex="54" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="53" name="add_ln49_14" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln49_14_fu_380_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="6" opcode="add" nodeLabel="5.0" m_display="0" m_delay="1.94" m_topoIndex="55" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="54" name="zext_ln49_30" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_30_fu_386_p1" coreId="826031421" contextFuncName="conv1d_ref" bitwidth="46" opcode="zext" nodeLabel="6.0" m_display="0" m_topoIndex="56" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>shl</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="55" name="shl_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="shl_ln49_fu_389_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="shl" coreId="75" contextFuncName="conv1d_ref" bitwidth="46" opcode="shl" nodeLabel="6.0" m_display="0" m_delay="2.79" m_topoIndex="57" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="56" name="zext_ln49_31" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_31_fu_395_p1" coreId="1701733735" contextFuncName="conv1d_ref" bitwidth="55" opcode="zext" nodeLabel="6.0" m_display="0" m_topoIndex="58" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>shl</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>sub</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="57" name="add_ln49_15" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln49_15_fu_399_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="6" opcode="add" nodeLabel="6.0" m_display="0" m_delay="1.94" m_topoIndex="59" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="58" name="zext_ln49_32" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln49_32_fu_419_p1" coreId="1768713801" contextFuncName="conv1d_ref" bitwidth="64" opcode="zext" nodeLabel="7.0" m_display="0" m_topoIndex="63" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>ashr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="59" name="Zw_addr" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1768300588" contextFuncName="conv1d_ref" bitwidth="5" opcode="getelementptr" nodeLabel="1.0" m_display="0" m_topoIndex="34" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>Zw</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="60" name="Zw_load" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." coreName="ROM" implIndex="auto" control="no" opType="rom" coreId="95" contextFuncName="conv1d_ref" bitwidth="1" opcode="load" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="2.15" m_topoIndex="35" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="61" name="zext_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln50_fu_342_p1" coreId="1768713801" contextFuncName="conv1d_ref" bitwidth="11" opcode="zext" nodeLabel="2.0" m_display="0" m_topoIndex="45" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="63" name="_ln49" lineNumber="49" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181" coreId="1919247457" contextFuncName="conv1d_ref" opcode="call" nodeLabel="2.0" nodeLatency="1" m_display="0" m_delay="1.61" m_topoIndex="46" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="49" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>bitconcatenate</dataInputObjs>
+      <dataInputObjs>select</dataInputObjs>
+      <dataInputObjs>input_r</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataInputObjs>read</dataInputObjs>
+      <dataInputObjs>weight</dataInputObjs>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="64" name="acc_3_loc_load" coreId="1768710959" bitwidth="23" opcode="load" nodeLabel="4.0" m_display="0" m_topoIndex="51" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="65" name="sext_ln11" lineNumber="11" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1685204785" contextFuncName="multiply_by_quantized_multiplier" bitwidth="54" opcode="sext" nodeLabel="4.0" m_display="0" m_topoIndex="52" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>mul</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="66" name="prod" lineNumber="11" originalName="prod" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="mul_23s_31ns_54_2_1_U36" coreName="Multiplier" implIndex="auto" control="no" opType="mul" coreId="3" contextFuncName="multiply_by_quantized_multiplier" bitwidth="54" opcode="mul" nodeLabel="4.0" nodeLatency="1" m_display="0" m_delay="6.86" m_topoIndex="53" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>sext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+      <dataOutputObjs>bitselect</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="67" name="sext_ln11_11" lineNumber="11" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="sext_ln11_11_fu_404_p1" coreId="1551066476" contextFuncName="multiply_by_quantized_multiplier" bitwidth="55" opcode="sext" nodeLabel="6.0" m_display="0" m_topoIndex="60" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>mul</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+      <dataOutputObjs>sub</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="68" name="tmp" lineNumber="16" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="tmp_fu_422_p3" coreId="1918986355" contextFuncName="multiply_by_quantized_multiplier" bitwidth="1" opcode="bitselect" nodeLabel="7.0" m_display="0" m_topoIndex="64" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="16" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>mul</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="69" name="prod_24" lineNumber="17" originalName="prod" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="prod_24_fu_407_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="55" opcode="add" nodeLabel="6.0" m_display="0" m_delay="3.29" m_topoIndex="61" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="17" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>sext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="70" name="prod_25" lineNumber="19" originalName="prod" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="prod_25_fu_413_p2" coreName="Adder" implIndex="fabric" control="no" opType="sub" coreId="1" contextFuncName="multiply_by_quantized_multiplier" bitwidth="55" opcode="sub" nodeLabel="6.0" m_display="0" m_delay="3.29" m_topoIndex="62" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="19" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>sext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="71" name="prod_26" lineNumber="16" originalName="prod" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="prod_26_fu_429_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="multiply_by_quantized_multiplier" bitwidth="55" opcode="select" nodeLabel="7.0" m_display="0" m_topoIndex="65" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="16" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>bitselect</dataInputObjs>
+      <dataInputObjs>sub</dataInputObjs>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="72" name="sext_ln11_12" lineNumber="11" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="sext_ln11_12_fu_435_p1" coreId="741946929" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="sext" nodeLabel="7.0" m_display="0" m_topoIndex="66" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="11" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>ashr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="ashr_ln21" lineNumber="21" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="ashr_ln21_fu_439_p2" coreName="Shifter" implIndex="auto_pipe" control="no" opType="ashr" coreId="75" contextFuncName="multiply_by_quantized_multiplier" bitwidth="64" opcode="ashr" nodeLabel="7.0" m_display="0" m_delay="4.28" m_topoIndex="67" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="21" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>sext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="rq" lineNumber="23" originalName="rq" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="rq_fu_445_p1" coreId="979906164" contextFuncName="multiply_by_quantized_multiplier" bitwidth="32" opcode="trunc" nodeLabel="7.0" m_display="0" m_topoIndex="68" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="23" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="multiply_by_quantized_multiplier"/>
+      <dataInputObjs>ashr</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="trunc_ln91" lineNumber="91" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="trunc_ln91_fu_449_p1" coreId="1633836916" contextFuncName="conv1d_ref" bitwidth="31" opcode="trunc" nodeLabel="7.0" m_display="0" m_topoIndex="69" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="91" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>ashr</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="76" name="q" lineNumber="91" originalName="q" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="q_fu_453_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="32" opcode="add" nodeLabel="7.0" m_display="0" m_delay="2.7" m_topoIndex="70" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="91" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>bitselect</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="77" name="add_ln91_2" lineNumber="91" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln91_2_fu_458_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="31" opcode="add" nodeLabel="7.0" m_display="0" m_delay="2.66" m_topoIndex="71" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="91" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="tmp_20" lineNumber="93" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="tmp_20_reg_663" coreId="741553468" contextFuncName="conv1d_ref" bitwidth="1" opcode="bitselect" nodeLabel="7.0" m_display="0" m_topoIndex="72" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="93" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="q_6" lineNumber="93" originalName="q" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="q_6_fu_471_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="conv1d_ref" bitwidth="31" opcode="select" nodeLabel="8.0" m_display="0" m_delay="0.94" m_topoIndex="73" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="93" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>bitselect</dataInputObjs>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>partselect</dataOutputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="tmp_21" lineNumber="94" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="tmp_21_fu_477_p4" coreId="695496297" contextFuncName="conv1d_ref" bitwidth="23" opcode="partselect" nodeLabel="8.0" m_display="0" m_topoIndex="74" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="94" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>icmp</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="81" name="icmp_ln94" lineNumber="94" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="icmp_ln94_fu_487_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="conv1d_ref" bitwidth="1" opcode="icmp" nodeLabel="8.0" m_display="0" m_delay="2.4" m_topoIndex="75" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="94" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>partselect</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="trunc_ln96" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="trunc_ln96_fu_493_p1" coreId="1663056756" contextFuncName="conv1d_ref" bitwidth="8" opcode="trunc" nodeLabel="8.0" m_display="0" m_topoIndex="76" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="select_ln96" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="select_ln96_fu_497_p3" coreName="Sel" implIndex="auto_sel" control="no" opType="select" coreId="73" contextFuncName="conv1d_ref" bitwidth="8" opcode="select" nodeLabel="8.0" m_display="0" m_delay="1.04" m_topoIndex="77" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="add_ln96_4" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln96_4_fu_345_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="11" opcode="add" nodeLabel="2.0" m_display="0" m_delay="2.12" m_topoIndex="47" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="85" name="zext_ln96" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln96_fu_351_p1" coreId="842019375" contextFuncName="conv1d_ref" bitwidth="13" opcode="zext" nodeLabel="2.0" m_display="0" m_topoIndex="48" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>add</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="86" name="add_ln96" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln96_fu_355_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="13" opcode="add" nodeLabel="2.0" m_display="0" m_delay="2.13" m_topoIndex="49" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="87" name="zext_ln96_4" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="zext_ln96_4_fu_505_p1" coreId="539780467" contextFuncName="conv1d_ref" bitwidth="64" opcode="zext" nodeLabel="9.0" m_display="0" m_topoIndex="78" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataOutputObjs>getelementptr</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="88" name="output_addr" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="539107901" contextFuncName="conv1d_ref" bitwidth="13" opcode="getelementptr" nodeLabel="9.0" m_display="0" m_topoIndex="79" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>output_r</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="output_addr_write_ln96" lineNumber="96" fileName="../common/conv1d_ref.c" fileDirectory=".." coreName="RAM" implIndex="auto" control="no" opType="ram" coreId="82" contextFuncName="conv1d_ref" opcode="store" nodeLabel="9.0" m_display="0" m_delay="3.25" m_topoIndex="80" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="96" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="90" name="add_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." rtlName="add_ln50_fu_298_p2" coreName="Adder" implIndex="fabric" control="no" opType="add" coreId="1" contextFuncName="conv1d_ref" bitwidth="8" opcode="add" nodeLabel="1.0" m_display="0" m_delay="2.11" m_topoIndex="36" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="indvar_flatten16_write_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1819243365" contextFuncName="conv1d_ref" opcode="store" nodeLabel="1.0" m_display="0" m_delay="1.61" m_topoIndex="37" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="92" name="oc_write_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="574449505" contextFuncName="conv1d_ref" opcode="store" nodeLabel="1.0" m_display="0" m_delay="1.61" m_topoIndex="38" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>select</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="93" name="ol_write_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="539768118" contextFuncName="conv1d_ref" opcode="store" nodeLabel="1.0" m_display="0" m_delay="1.61" m_topoIndex="39" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <dataInputObjs>add</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="94" name="br_ln50" lineNumber="50" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="1885414953" contextFuncName="conv1d_ref" opcode="br" nodeLabel="9.0" m_display="0" m_topoIndex="81" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="50" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+      <controlInputObjs>VITIS_LOOP_54_3</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../common/conv1d_ref.c">
+      <validLinenumbers>50</validLinenumbers>
+      <validLinenumbers>49</validLinenumbers>
+      <validLinenumbers>11</validLinenumbers>
+      <validLinenumbers>16</validLinenumbers>
+      <validLinenumbers>17</validLinenumbers>
+      <validLinenumbers>19</validLinenumbers>
+      <validLinenumbers>21</validLinenumbers>
+      <validLinenumbers>23</validLinenumbers>
+      <validLinenumbers>91</validLinenumbers>
+      <validLinenumbers>93</validLinenumbers>
+      <validLinenumbers>94</validLinenumbers>
+      <validLinenumbers>96</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="97" name="for.end62.loopexit" type="BlockType">
+    <controlInputObjs>VITIS_LOOP_54_3</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="96" name="_ln99" lineNumber="99" fileName="../common/conv1d_ref.c" fileDirectory=".." coreId="678716277" contextFuncName="conv1d_ref" opcode="ret" nodeLabel="1.0" m_display="0" m_topoIndex="40" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../common/conv1d_ref.c" linenumber="99" fileDirectory="D:\Thesis\workspaces\model-in-hls\vitis_hls_prj" functionName="conv1d_ref"/>
+    </node_objs>
+    <fileValidLineNumbers fileName="../common/conv1d_ref.c">
+      <validLinenumbers>99</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <ScheduleInfo time="0"/>
+  <ScheduleInfo time="1"/>
+  <ScheduleInfo time="2"/>
+  <ScheduleInfo time="3"/>
+  <ScheduleInfo time="4"/>
+  <ScheduleInfo time="5"/>
+  <ScheduleInfo time="6"/>
+  <ScheduleInfo time="7"/>
+  <ScheduleInfo time="8"/>
+  <ScheduleInfo time="9"/>
+  <regnodes realName="indvar_flatten16_reg_523">
+    <nodeIds>12</nodeIds>
+  </regnodes>
+  <regnodes realName="add_ln49_14_reg_632">
+    <nodeIds>53</nodeIds>
+  </regnodes>
+  <regnodes realName="p_mid_reg_587">
+    <nodeIds>37</nodeIds>
+  </regnodes>
+  <regnodes realName="multiplier_addr_reg_572">
+    <nodeIds>47</nodeIds>
+  </regnodes>
+  <regnodes realName="multiplier_load_cast_reg_617">
+    <nodeIds>49</nodeIds>
+  </regnodes>
+  <regnodes realName="sext_ln11_reg_622">
+    <nodeIds>65</nodeIds>
+  </regnodes>
+  <regnodes realName="shift_addr_reg_577">
+    <nodeIds>50</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_25_reg_653">
+    <nodeIds>70</nodeIds>
+  </regnodes>
+  <regnodes realName="shift_load_reg_602">
+    <nodeIds>51</nodeIds>
+  </regnodes>
+  <regnodes realName="ol_reg_509">
+    <nodeIds>10</nodeIds>
+  </regnodes>
+  <regnodes realName="oc_reg_516">
+    <nodeIds>11</nodeIds>
+  </regnodes>
+  <regnodes realName="bias_addr_reg_567">
+    <nodeIds>45</nodeIds>
+  </regnodes>
+  <regnodes realName="Zw_load_reg_607">
+    <nodeIds>60</nodeIds>
+  </regnodes>
+  <regnodes realName="select_ln96_reg_668">
+    <nodeIds>83</nodeIds>
+  </regnodes>
+  <regnodes realName="Zx_offset_read_reg_530">
+    <nodeIds>14</nodeIds>
+  </regnodes>
+  <regnodes realName="bias_load_reg_592">
+    <nodeIds>46</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_24_reg_648">
+    <nodeIds>69</nodeIds>
+  </regnodes>
+  <regnodes realName="acc_3_loc_reg_536">
+    <nodeIds>15</nodeIds>
+  </regnodes>
+  <regnodes realName="add_ln49_15_reg_643">
+    <nodeIds>57</nodeIds>
+  </regnodes>
+  <regnodes realName="Zw_addr_reg_582">
+    <nodeIds>59</nodeIds>
+  </regnodes>
+  <regnodes realName="add_ln96_reg_612">
+    <nodeIds>86</nodeIds>
+  </regnodes>
+  <regnodes realName="zext_ln91_reg_547">
+    <nodeIds>17</nodeIds>
+  </regnodes>
+  <regnodes realName="prod_reg_637">
+    <nodeIds>66</nodeIds>
+  </regnodes>
+  <regnodes realName="zext_ln49_29_reg_627">
+    <nodeIds>52</nodeIds>
+  </regnodes>
+  <regnodes realName="Zy_offset_cast_reg_542">
+    <nodeIds>16</nodeIds>
+  </regnodes>
+  <regnodes realName="select_ln49_reg_555">
+    <nodeIds>33</nodeIds>
+  </regnodes>
+  <regnodes realName="add_ln91_2_reg_658">
+    <nodeIds>77</nodeIds>
+  </regnodes>
+  <regnodes realName="trunc_ln49_reg_561">
+    <nodeIds>36</nodeIds>
+  </regnodes>
+  <regnodes realName="multiplier_load_reg_597">
+    <nodeIds>48</nodeIds>
+  </regnodes>
+  <regnodes realName="tmp_20_reg_663">
+    <nodeIds>78</nodeIds>
+  </regnodes>
+  <expressionNodes realName="p_shl1_cast_mid2_v_fu_331">
+    <nodeIds>39</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="output_addr_gep_fu_168">
+    <nodeIds>88</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln49_11_fu_282">
+    <nodeIds>43</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_26_fu_429">
+    <nodeIds>71</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln49_fu_270">
+    <nodeIds>36</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_11_fu_404">
+    <nodeIds>67</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="q_fu_453">
+    <nodeIds>76</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln96_fu_493">
+    <nodeIds>82</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln91_2_fu_458">
+    <nodeIds>77</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_31_fu_395">
+    <nodeIds>56</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bias_addr_gep_fu_116">
+    <nodeIds>45</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_27_fu_338">
+    <nodeIds>40</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_21_fu_477">
+    <nodeIds>80</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Zw_addr_gep_fu_155">
+    <nodeIds>59</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_fu_367">
+    <nodeIds>65</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln49_6_fu_274">
+    <nodeIds>41</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_fu_422">
+    <nodeIds>68</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln96_fu_497">
+    <nodeIds>83</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln49_14_fu_380">
+    <nodeIds>53</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_fu_327">
+    <nodeIds>38</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln49_fu_224">
+    <nodeIds>24</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="ashr_ln21_fu_439">
+    <nodeIds>73</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_24_fu_407">
+    <nodeIds>69</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln49_fu_230">
+    <nodeIds>25</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="shl_ln49_fu_389">
+    <nodeIds>55</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_30_fu_386">
+    <nodeIds>54</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="rq_fu_445">
+    <nodeIds>74</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="ol_fu_88">
+    <nodeIds>10</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln49_15_fu_399">
+    <nodeIds>57</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln49_16_fu_256">
+    <nodeIds>34</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="indvar_flatten16_fu_96">
+    <nodeIds>12</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="q_6_fu_471">
+    <nodeIds>79</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln50_fu_242">
+    <nodeIds>32</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="oc_fu_92">
+    <nodeIds>11</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln49_10_fu_262">
+    <nodeIds>35</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln50_fu_298">
+    <nodeIds>90</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_mid_fu_319">
+    <nodeIds>37</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln96_fu_351">
+    <nodeIds>85</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_32_fu_419">
+    <nodeIds>58</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_28_fu_290">
+    <nodeIds>44</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln50_fu_342">
+    <nodeIds>61</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln94_fu_487">
+    <nodeIds>81</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln49_29_fu_377">
+    <nodeIds>52</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln96_4_fu_505">
+    <nodeIds>87</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Zy_offset_cast_fu_198">
+    <nodeIds>16</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln49_fu_248">
+    <nodeIds>33</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln91_fu_202">
+    <nodeIds>17</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln96_fu_355">
+    <nodeIds>86</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln11_12_fu_435">
+    <nodeIds>72</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="add_ln96_4_fu_345">
+    <nodeIds>84</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="prod_25_fu_413">
+    <nodeIds>70</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln91_fu_449">
+    <nodeIds>75</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="acc_3_loc_fu_100">
+    <nodeIds>15</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="shift_addr_gep_fu_142">
+    <nodeIds>50</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_20_fu_463">
+    <nodeIds>78</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="multiplier_addr_gep_fu_129">
+    <nodeIds>47</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="multiplier_load_cast_fu_361">
+    <nodeIds>49</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln49_7_fu_278">
+    <nodeIds>42</nodeIds>
+  </expressionNodes>
+  <moduleNodes realName="grp_fu_371">
+    <nodeIds>66</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_conv1d_ref_Pipeline_VITIS_LOOP_54_3_VITIS_LOOP_55_4_fu_181">
+    <nodeIds>63</nodeIds>
+  </moduleNodes>
+  <ioNodes realName="indvar_flatten16_load_load_fu_221">
+    <nodeIds>23</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln49_store_fu_211">
+    <nodeIds>19</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln50_store_fu_314">
+    <nodeIds>93</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln50_store_fu_304">
+    <nodeIds>91</nodeIds>
+  </ioNodes>
+  <ioNodes realName="oc_load_load_fu_239">
+    <nodeIds>29</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln49_store_fu_216">
+    <nodeIds>20</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln50_store_fu_309">
+    <nodeIds>92</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Zy_offset_read_read_fu_104">
+    <nodeIds>13</nodeIds>
+  </ioNodes>
+  <ioNodes realName="acc_3_loc_load_load_fu_364">
+    <nodeIds>64</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln49_store_fu_206">
+    <nodeIds>18</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Zx_offset_read_read_fu_110">
+    <nodeIds>14</nodeIds>
+  </ioNodes>
+  <ioNodes realName="ol_load_load_fu_236">
+    <nodeIds>28</nodeIds>
+  </ioNodes>
+  <memoryPorts dataString="Zw">
+    <nodeIds>60</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="bias">
+    <nodeIds>46</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="multiplier">
+    <nodeIds>48</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="output_r">
+    <nodeIds>89</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="shift">
+    <nodeIds>51</nodeIds>
+  </memoryPorts>
+  <ioPorts name="Zw(p0)">
+    <contents name="load">
+      <nodeIds>60</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="Zx_offset">
+    <contents name="read">
+      <nodeIds>14</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="Zy_offset">
+    <contents name="read">
+      <nodeIds>13</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="bias(p0)">
+    <contents name="load">
+      <nodeIds>46</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="multiplier(p0)">
+    <contents name="load">
+      <nodeIds>48</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="output_r(p0)">
+    <contents name="store">
+      <nodeIds>89</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="shift(p0)">
+    <contents name="load">
+      <nodeIds>51</nodeIds>
+    </contents>
+  </ioPorts>
+  <fsm>
+    <states id="1">
+      <operations id="10" stage="1" latency="1"/>
+      <operations id="11" stage="1" latency="1"/>
+      <operations id="12" stage="1" latency="1"/>
+      <operations id="13" stage="1" latency="1"/>
+      <operations id="14" stage="1" latency="1"/>
+      <operations id="15" stage="1" latency="1"/>
+      <operations id="16" stage="1" latency="1"/>
+      <operations id="17" stage="1" latency="1"/>
+      <operations id="18" stage="1" latency="1"/>
+      <operations id="19" stage="1" latency="1"/>
+      <operations id="20" stage="1" latency="1"/>
+      <operations id="21" stage="1" latency="1"/>
+    </states>
+    <states id="2">
+      <operations id="23" stage="1" latency="1"/>
+      <operations id="24" stage="1" latency="1"/>
+      <operations id="25" stage="1" latency="1"/>
+      <operations id="26" stage="1" latency="1"/>
+      <operations id="28" stage="1" latency="1"/>
+      <operations id="29" stage="1" latency="1"/>
+      <operations id="32" stage="1" latency="1"/>
+      <operations id="33" stage="1" latency="1"/>
+      <operations id="34" stage="1" latency="1"/>
+      <operations id="35" stage="1" latency="1"/>
+      <operations id="36" stage="1" latency="1"/>
+      <operations id="41" stage="1" latency="1"/>
+      <operations id="42" stage="1" latency="1"/>
+      <operations id="43" stage="1" latency="1"/>
+      <operations id="44" stage="1" latency="1"/>
+      <operations id="45" stage="1" latency="1"/>
+      <operations id="46" stage="2" latency="2"/>
+      <operations id="47" stage="1" latency="1"/>
+      <operations id="48" stage="2" latency="2"/>
+      <operations id="50" stage="1" latency="1"/>
+      <operations id="51" stage="2" latency="2"/>
+      <operations id="59" stage="1" latency="1"/>
+      <operations id="60" stage="2" latency="2"/>
+      <operations id="90" stage="1" latency="1"/>
+      <operations id="91" stage="1" latency="1"/>
+      <operations id="92" stage="1" latency="1"/>
+      <operations id="93" stage="1" latency="1"/>
+      <operations id="96" stage="1" latency="1"/>
+    </states>
+    <states id="3">
+      <operations id="37" stage="1" latency="1"/>
+      <operations id="38" stage="1" latency="1"/>
+      <operations id="39" stage="1" latency="1"/>
+      <operations id="40" stage="1" latency="1"/>
+      <operations id="46" stage="1" latency="2"/>
+      <operations id="48" stage="1" latency="2"/>
+      <operations id="51" stage="1" latency="2"/>
+      <operations id="60" stage="1" latency="2"/>
+      <operations id="61" stage="1" latency="1"/>
+      <operations id="63" stage="2" latency="2"/>
+      <operations id="84" stage="1" latency="1"/>
+      <operations id="85" stage="1" latency="1"/>
+      <operations id="86" stage="1" latency="1"/>
+    </states>
+    <states id="4">
+      <operations id="63" stage="1" latency="2"/>
+    </states>
+    <states id="5">
+      <operations id="49" stage="1" latency="1"/>
+      <operations id="64" stage="1" latency="1"/>
+      <operations id="65" stage="1" latency="1"/>
+      <operations id="66" stage="2" latency="2"/>
+    </states>
+    <states id="6">
+      <operations id="52" stage="1" latency="1"/>
+      <operations id="53" stage="1" latency="1"/>
+      <operations id="66" stage="1" latency="2"/>
+    </states>
+    <states id="7">
+      <operations id="54" stage="1" latency="1"/>
+      <operations id="55" stage="1" latency="1"/>
+      <operations id="56" stage="1" latency="1"/>
+      <operations id="57" stage="1" latency="1"/>
+      <operations id="67" stage="1" latency="1"/>
+      <operations id="69" stage="1" latency="1"/>
+      <operations id="70" stage="1" latency="1"/>
+    </states>
+    <states id="8">
+      <operations id="58" stage="1" latency="1"/>
+      <operations id="68" stage="1" latency="1"/>
+      <operations id="71" stage="1" latency="1"/>
+      <operations id="72" stage="1" latency="1"/>
+      <operations id="73" stage="1" latency="1"/>
+      <operations id="74" stage="1" latency="1"/>
+      <operations id="75" stage="1" latency="1"/>
+      <operations id="76" stage="1" latency="1"/>
+      <operations id="77" stage="1" latency="1"/>
+      <operations id="78" stage="1" latency="1"/>
+    </states>
+    <states id="9">
+      <operations id="79" stage="1" latency="1"/>
+      <operations id="80" stage="1" latency="1"/>
+      <operations id="81" stage="1" latency="1"/>
+      <operations id="82" stage="1" latency="1"/>
+      <operations id="83" stage="1" latency="1"/>
+    </states>
+    <states id="10">
+      <operations id="30" stage="1" latency="1"/>
+      <operations id="31" stage="1" latency="1"/>
+      <operations id="62" stage="1" latency="1"/>
+      <operations id="87" stage="1" latency="1"/>
+      <operations id="88" stage="1" latency="1"/>
+      <operations id="89" stage="1" latency="1"/>
+      <operations id="94" stage="1" latency="1"/>
+    </states>
+    <transitions inState="1" outState="2">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="2" outState="3">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="3" outState="4">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="4" outState="5">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="5" outState="6">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="6" outState="7">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="7" outState="8">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="8" outState="9">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="9" outState="10">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="10" outState="2">
+      <condition id="-1"/>
+    </transitions>
+  </fsm>
+  <CFGRegionsRoot>
+    <cfgRegions mId="1" mTag="conv1d_ref" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1" mMinLatency="573441" mMaxLatency="573441">
+      <subRegions>2</subRegions>
+      <subRegions>3</subRegions>
+      <subRegions>4</subRegions>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="2" mTag="Entry" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1">
+      <basicBlocks>22</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="3" mTag="VITIS_LOOP_49_1_VITIS_LOOP_50_2" mII="-1" mDepth="-1" mMinTripCount="5120" mMaxTripCount="5120" mMinLatency="573440" mMaxLatency="573440" mType="1">
+      <basicBlocks>27</basicBlocks>
+      <basicBlocks>95</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+    <cfgRegions mId="4" mTag="Return" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1">
+      <basicBlocks>97</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+  </CFGRegionsRoot>
+</cdfg:DBCdfg>

@@ -1,0 +1,22 @@
+INFO: [COSIM-47] Using XSIM for RTL simulation.
+INFO: [COSIM-14] Instrumenting C test bench ...
+   Build using "E:/Xilinx/Vitis_HLS/2022.1/tps/win64/msys64/mingw64/bin/g++"
+   Compiling cnn_common_stage_hls.cpp_pre.cpp.tb.cpp
+   Compiling apatb_cnn_common_stage_hls.cpp
+   Compiling tb_cnn_common_stage_hls.cpp_pre.cpp.tb.cpp
+   Compiling downsample.c_pre.c.tb.c
+   Compiling add_ref.c_pre.c.tb.c
+   Compiling resblock2.c_pre.c.tb.c
+   Compiling quant.c_pre.c.tb.c
+   Compiling conv1d_ref.c_pre.c.tb.c
+   Compiling resblock.c_pre.c.tb.c
+   Compiling stem.c_pre.c.tb.c
+   Compiling relu_ref.c_pre.c.tb.c
+   Compiling apatb_cnn_common_stage_hls_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM-302] Starting C TB testing ... 
+INFO: [COSIM-333] Generating C post check test bench ...
+INFO: [COSIM-12] Generating RTL test bench ...
+INFO: [COSIM-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM-323] Starting verilog simulation. 
+INFO: [COSIM-15] Starting XSIM ...
