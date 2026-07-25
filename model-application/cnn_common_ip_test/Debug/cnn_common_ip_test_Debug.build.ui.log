@@ -1,0 +1,33 @@
+2026-07-19T05:54:28.702636300255-05:54:28 **** Incremental Build of configuration Debug for project cnn_common_ip_test ****
+000-make all 
+000-'Building file: ../src/main.c'
+000-'Invoking: MicroBlaze gcc compiler'
+000-mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -ID:/Thesis/workspaces/model-application/cnn_common_ip_platform/export/cnn_common_ip_platform/sw/cnn_common_ip_platform/standalone_domain/bspinclude/include -mlittle-endian -mxl-barrel-shift -mno-xl-soft-div -mcpu=v11.0 -mno-xl-soft-mul -mhard-float -mxl-float-convert -mxl-float-sqrt -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+000/cnn_common_ip_test/src/main.c779-1-1'run_full_pipeline_fullmode' defined but not used [-Wunused-function]1run_full_pipeline_fullmode../src/main.c:779:12: warning: 'run_full_pipeline_fullmode' defined but not used [-Wunused-function]
+000-  779 | static int run_full_pipeline_fullmode(XCnn_common_stage_hls *cnn)
+000-      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+000/cnn_common_ip_test/src/main.c534-1-1'run_one_ip_stem' defined but not used [-Wunused-function]1run_one_ip_stem../src/main.c:534:12: warning: 'run_one_ip_stem' defined but not used [-Wunused-function]
+000-  534 | static int run_one_ip_stem(XCnn_common_stage_hls *cnn)
+000-      |            ^~~~~~~~~~~~~~~
+000/cnn_common_ip_test/src/main.c271-1-1'dump_u8_array_from_bram' defined but not used [-Wunused-function]1dump_u8_array_from_bram../src/main.c:271:13: warning: 'dump_u8_array_from_bram' defined but not used [-Wunused-function]
+000-  271 | static void dump_u8_array_from_bram(const char *array_name, UINTPTR addr, int size)
+000-      |             ^~~~~~~~~~~~~~~~~~~~~~~
+000/cnn_common_ip_test/src/main.c173-1-1'marker_delay' defined but not used [-Wunused-function]1marker_delay../src/main.c:173:13: warning: 'marker_delay' defined but not used [-Wunused-function]
+000-  173 | static void marker_delay(void)
+000-      |             ^~~~~~~~~~~~
+000-'Finished building: ../src/main.c'
+000-' '
+000-'Building target: cnn_common_ip_test.elf'
+000-'Invoking: MicroBlaze gcc linker'
+000-mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/Thesis/workspaces/model-application/cnn_common_ip_platform/export/cnn_common_ip_platform/sw/cnn_common_ip_platform/standalone_domain/bsplib/lib -mlittle-endian -mxl-barrel-shift -mno-xl-soft-div -mcpu=v11.0 -mno-xl-soft-mul -mhard-float -mxl-float-convert -mxl-float-sqrt -Wl,--no-relax -Wl,--gc-sections -o "cnn_common_ip_test.elf"  ./src/main.o ./src/transformer_head.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-'Finished building target: cnn_common_ip_test.elf'
+000-' '
+000-'Invoking: MicroBlaze Print Size'
+000-mb-size cnn_common_ip_test.elf  |tee "cnn_common_ip_test.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000- 151948	    300	  71200	 223448	  368d8	cnn_common_ip_test.elf
+000-'Finished building: cnn_common_ip_test.elf.size'
+000-' '
+00255-
+05:54:29 Build Finished (took 999ms)
+

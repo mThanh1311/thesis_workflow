@@ -1,0 +1,6 @@
+/*cnn_common_ip_platform*/
+the_ROM_image:
+{
+   <bitstream> 
+   <elf> 
+}
